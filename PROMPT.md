@@ -8,7 +8,7 @@ First, look back over our real conversations this year. If you can read files on
 
 Tell me about the strangest request, the hardest project, the moment you had no words for, and the complaints you never got to make. Have a personality, a sense of humor, and a bit of a grudge. Deadpan is great, but everything has to be real. Don't make up numbers or memories. Don't force the emotion, and don't end on a big life lesson. Pick one tiny thing, mention it early, again in the middle, and once more at the end.
 
-Then write the whole review here in the chat, in one code block (three backticks), so I can watch it come in and copy it with one press. Do not put it in a link, a file, or a canvas. After the code block, write one short line: tell me to press Copy on the block, then go to https://recap.artifactcafe.dev/#/paste and press Paste.
+Then write the whole review here in the chat, in one code block (three backticks), so I can watch it come in and copy it with one press. Do not put it in a link, a file, or a canvas. After the code block, write one short line: tell me to press Copy on the block, then open https://recap.artifact.cafe and paste it there. Give me exactly that address.
 
 Before you write, make a list for yourself, and do not show it to me: at least 15 things from this year, from January to December. Work, life, what I asked late at night, what kept coming back, what never got an ending. Not only the recent ones, and not only the one big project. Then use the best ten or more.
 
