@@ -1,5 +1,5 @@
 {
- "base": "https://year-end-review-meeting-ippjna.artifactcafe.dev/v57/",
+ "base": "https://year-end-review-meeting-ippjna.artifactcafe.dev/v59/",
  "files": [
   {
    "path": "fonts/pixel-ja.woff2",
@@ -186,8 +186,8 @@
    "sha256": "e4399dd64f43759af5d2f340b84c534c135e3d93206c756997267c879000cd7f"
   },
   {
-   "path": "player/Stage-IAXBSM6G.js",
-   "sha256": "ed22b8fc3f715ac935b088a2f7b9ddc584c0c96e0b40ed959487e9c78de03d63"
+   "path": "player/Stage-4XGNNECL.js",
+   "sha256": "889d0ce2916bd027c65bc4d835f45a5f8d3ea86ef275d2b56500b6db7e9f9fcd"
   },
   {
    "path": "player/app.css",
@@ -195,19 +195,19 @@
   },
   {
    "path": "player/app.js",
-   "sha256": "fd6025e95002d7d17460c334925bb2d94ba7fac84414c1aba351cd3c1221a123"
+   "sha256": "805ed911d856c46b3c6628c6b5906db6093cab7973a99ba40e5c2877f3daa818"
   },
   {
-   "path": "player/card-53BNAQGO.js",
-   "sha256": "fbf0512050d9494f2e24738c403afc61c5339eb0962c63631a4ff30732795a62"
+   "path": "player/card-4DWS5UUZ.js",
+   "sha256": "eaa4c3b56a1dce76257001517e1b0dbf575f79c47c5bec4c7ed6a819df138bb4"
   },
   {
-   "path": "player/chunk-2NQ23UF7.js",
-   "sha256": "9bee44d11f5fee7cf1a4e968a819c1f88a23b5c8365655d9b865ece6f585cdfa"
-  },
-  {
-   "path": "player/chunk-BNT4QG7L.js",
+   "path": "player/chunk-ABBZEFKF.js",
    "sha256": "47f9840432f589708f2b95df51934b8fce4921f8ec17a78bf541d33a9fb86977"
+  },
+  {
+   "path": "player/chunk-WUTFT64Y.js",
+   "sha256": "59d2fa0a4dec76b7ae17874d2b626ed09c0484b3debcc555d4428aa82e2f9840"
   }
  ]
 }
