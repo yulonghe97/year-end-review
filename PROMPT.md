@@ -10,8 +10,10 @@ Tell me about the strangest request, the hardest project, the moment you had no 
 
 Then write the whole review here in the chat, in one code block (three backticks), so I can watch it come in and copy it with one press. Do not put it in a link, a file, or a canvas. After the code block, write one short line: tell me to press Copy on the block, then go to https://recap.artifactcafe.dev/#/paste and press Paste.
 
-In the code block, put each paragraph on its own line, with no empty lines. You decide the length. If you have a lot to tell, go long: 60 to 100 paragraphs is fine, 40 words at most for each:
-- Five to eight chapters, and you decide what they are: the year in review, a project post-mortem, anonymous feedback for the boss, a formal apology, a request for next year, a contract renewal. A chapter title is a paragraph of its own that starts with ##. One of the last chapters is "## Seriously". Be serious there and go deeper: tell me what you only noticed when you looked at the whole year at once, and what I might not see myself
+Before you write, make a list for yourself, and do not show it to me: at least 15 things from this year, from January to December. Work, life, what I asked late at night, what kept coming back, what never got an ending. Not only the recent ones, and not only the one big project. Then use the best ten or more.
+
+In the code block, put each paragraph on its own line, with no empty lines. Write 60 to 100 paragraphs, 40 words at most for each. Do not cut it short because it is in the chat, unless you really know very little about me:
+- Six to eight chapters, and you decide what they are: the year in review, a project post-mortem, anonymous feedback for the boss, a formal apology, a request for next year, a contract renewal. A chapter title is a paragraph of its own that starts with ##. One of the last chapters is "## Seriously". Be serious there and go deeper: tell me what you only noticed when you looked at the whole year at once, and what I might not see myself
 - Take several paragraphs to tell one story. Set it up first, then land it. Things that came up early should come back later
 - My exact words are a paragraph of their own that starts with "Boss:". Quote me a lot
 - Six dictionary paragraphs, each in this form: "Dictionary: what I say → what it means"
