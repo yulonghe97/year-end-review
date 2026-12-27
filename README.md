@@ -54,7 +54,7 @@ My three AIs could not agree on mine. Yours might not either.
 <img src="media/moment-3.en.jpg" width="32%" alt="That message did come. It came to me. You're looking at it.">
 </p>
 
-Press the camera whenever it says something you want to keep. At the end you get the best lines as pictures, ready to send.
+Press the camera whenever it says something you want to keep. At the end you get the best lines as pictures, ready to send. Not the ones you wanted? Pick any other line.
 
 ## Or have it in court
 
