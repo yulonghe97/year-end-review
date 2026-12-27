@@ -51,7 +51,7 @@ AIがひとつふたつ質問して、一年を振り返り、リンクをくれ
 <img src="media/spaceship.jpg" width="49%" alt="宇宙船">
 </p>
 
-ほかの場所がいいなら、そう言うだけです。「古い録音スタジオ。ロボットは大きなヘッドホン」と頼んだら、こうなりました：
+ほかの場所がいいなら、[公式サイト](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)の「テーマ」から作るか、AIにそう言うだけです。「古い録音スタジオ。ロボットは大きなヘッドホン」と頼んだら、こうなりました：
 
 <p align="center">
 <img src="media/studio.jpg" width="60%" alt="ひとことの依頼からAIが作った録音スタジオ">

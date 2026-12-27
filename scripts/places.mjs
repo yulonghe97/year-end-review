@@ -90,6 +90,14 @@ var readMod = (raw) => {
 var OFFICE = { id: "office", name: { en: "Pixel office", ja: "ピクセルオフィス", zh: "像素办公室" } };
 var STAGE = { id: "3d", name: { en: "3D", ja: "3D", zh: "3D" }, stage: "3d" };
 var SHELF = [STAGE, OFFICE, ...PLACES.map((p) => ({ id: p.id, mod: p.mod, name: { en: p.en, ja: p.ja, zh: p.zh } }))];
+var placeIn = (text) => {
+  const from = text.indexOf("{");
+  const to = text.lastIndexOf("}");
+  if (from < 0 || to < from)
+    return "";
+  const raw = text.slice(from, to + 1).replace(/[“”]/gu, '"').replaceAll("~", "").replace(/\s*\n\s*/gu, "");
+  return readMod(raw) ? raw : "";
+};
 var skinOf = (scene) => {
   const text = scene.trim();
   if (text.startsWith("{")) {
@@ -110,6 +118,7 @@ export {
   STAGE,
   WEATHER,
   isJapanese,
+  placeIn,
   plainLabels,
   readMod,
   skinOf

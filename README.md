@@ -51,7 +51,7 @@ It plays in 3D. You can also be reviewed in a courtroom, under the sea, in a lit
 <img src="media/spaceship.jpg" width="49%" alt="Spaceship">
 </p>
 
-Want somewhere else? Just say so. I asked for "an old recording studio, and the robots wear big headphones" and got this:
+Want somewhere else? Press **Theme** on [the website](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd), or just tell your AI. I asked for "an old recording studio, and the robots wear big headphones" and got this:
 
 <p align="center">
 <img src="media/studio.jpg" width="60%" alt="A recording studio that an AI made from one sentence">

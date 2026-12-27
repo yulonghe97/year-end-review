@@ -51,7 +51,7 @@
 <img src="media/spaceship.jpg" width="49%" alt="飞船">
 </p>
 
-都不想要？直接跟它说。我说了一句「老录音棚，机器人都戴大耳机」，它就画了这个：
+都不想要？在[官网](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)右上角点「换场景」自己做一个，或者直接跟你的 AI 说。我说了一句「老录音棚，机器人都戴大耳机」，它就画了这个：
 
 <p align="center">
 <img src="media/studio.jpg" width="60%" alt="AI 照一句话画出来的录音棚">
