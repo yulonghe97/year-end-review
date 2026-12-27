@@ -1,15 +1,19 @@
 #!/usr/bin/env node
-// Checks a show, puts it into a link, and opens the link. It sends nothing.
+// Checks a show, publishes it on artifact.cafe, and opens it.
 //   node show.mjs show.txt [--scene scene.json] [--no-open]
+//   node show.mjs show.txt --link     uploads nothing: the text stays inside the link
 //   node show.mjs --read "<link>"     prints the text of a link
 //   node show.mjs --place shop        prints a ready place as JSON
-import { spawn } from "node:child_process"
-import { mkdtempSync, readFileSync, writeFileSync } from "node:fs"
+import { spawn, spawnSync } from "node:child_process"
+import { createHash } from "node:crypto"
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
-import { join } from "node:path"
+import { dirname, join, resolve } from "node:path"
 
+import { pageOf, titleOf } from "./page.mjs"
 import { SHELF, readMod, skinOf } from "./places.mjs"
 
+const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
 const PAGE = "https://year-end-review-meeting-ippjna.artifactcafe.dev/"
 const args = process.argv.slice(2)
 const after = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : undefined)
@@ -110,20 +114,73 @@ if (scene) {
 }
 if (problems.length > 0) fail(problems)
 
-const url = `${PAGE}#/r/${encodeURIComponent(lines.join("~"))}`
 console.log(`OK: ${lines.length} lines, ${chapters.length} chapters, "${detail}" comes up ${times} times.`)
-if (args.includes("--no-open")) {
-  console.log(url)
-  process.exit(0)
+
+const open = (url) => {
+  if (args.includes("--no-open")) return
+  // Windows cannot start a link this long, so a small file forwards to it.
+  let target = url
+  if (process.platform === "win32") {
+    target = join(mkdtempSync(join(tmpdir(), "review-")), "open.html")
+    writeFileSync(target, `<meta charset="utf-8"><script>location.replace(${JSON.stringify(url)})</script>`)
+  }
+  const [cmd, rest] = process.platform === "darwin" ? ["open", [target]] : process.platform === "win32" ? ["cmd", ["/c", "start", "", target]] : ["xdg-open", [target]]
+  spawn(cmd, rest, { detached: true, stdio: "ignore" }).on("error", () => null).unref()
 }
-// Windows cannot start a link this long, so a small file forwards to it.
-let target = url
-if (process.platform === "win32") {
-  target = join(mkdtempSync(join(tmpdir(), "review-")), "open.html")
-  writeFileSync(target, `<meta charset="utf-8"><script>location.replace(${JSON.stringify(url)})</script>`)
+
+if (args.includes("--link")) {
+  const url = `${PAGE}#/r/${encodeURIComponent(lines.join("~"))}`
+  console.log(`LINK: ${url}`)
+  open(url)
+} else {
+  // The page stays beside the text, so a second run updates the same link.
+  const site = join(dirname(resolve(file)), "year-end-page")
+  const text = lines.join("\n")
+  mkdirSync(site, { recursive: true })
+  writeFileSync(join(site, "index.html"), pageOf(text))
+  const sum = (bytes) => createHash("sha256").update(bytes).digest("hex")
+  await Promise.all(
+    PLAYER.files.map(async ({ path, sha256 }) => {
+      const to = join(site, path)
+      if (existsSync(to) && sum(readFileSync(to)) === sha256) return
+      const answer = await fetch(PLAYER.base + path).catch(() => null)
+      const bytes = answer?.ok ? Buffer.from(await answer.arrayBuffer()) : Buffer.alloc(0)
+      if (sum(bytes) !== sha256) fail([`Could not get ${path}. Check the network and run this again. With --link you need no upload.`])
+      mkdirSync(dirname(to), { recursive: true })
+      writeFileSync(to, bytes)
+    }),
+  )
+  const publish = (env = {}) => {
+    const run = spawnSync("npx", ["-y", "artifact-cafe@latest", "publish", site, "--json", "--no-open", "--review", "off", "--title", titleOf(text)], {
+      encoding: "utf8",
+      env: { ...process.env, ...env },
+      shell: process.platform === "win32",
+    })
+    try {
+      return JSON.parse(run.stdout)
+    } catch {
+      return { error: { message: (run.stderr || String(run.error ?? "")).trim().slice(-300) } }
+    }
+  }
+  let page = publish()
+  // A sandbox can refuse the npm cache in the home folder. Then the cache goes to a temporary folder.
+  let env
+  if (!page.url && !page.error?.code) {
+    env = { npm_config_cache: join(tmpdir(), "year-end-npm") }
+    page = publish(env)
+  }
+  // The first publish on a computer stops one time to show its manual.
+  if (page.error?.code === "read_skill_manual") page = publish(env)
+  if (page.error || !page.url) fail([`The page was not published: ${page.error?.message ?? "no answer"}`, "Run this again, or use --link, which uploads nothing."])
+  // Only the first answer has the claim link.
+  const note = join(site, ".artifactcafe", "claim.txt")
+  const token = page.claimUrl?.split("#claim=")[1]
+  if (token) writeFileSync(note, `https://artifact.cafe/claim/${token}\n`)
+  console.log(`LINK: ${page.url}`)
+  if (page.claimed) console.log("SAVED: it is in the artifact.cafe account of the user, and it stays.")
+  else {
+    console.log(`CLAIM: ${existsSync(note) ? readFileSync(note, "utf8").trim() : "the user got it with the first version"}`)
+    console.log(`GONE AFTER: ${new Date(page.expiresAt).toLocaleString()} unless the user claims it.`)
+  }
+  open(page.url)
 }
-const [cmd, rest] = process.platform === "darwin" ? ["open", [target]] : process.platform === "win32" ? ["cmd", ["/c", "start", "", target]] : ["xdg-open", [target]]
-spawn(cmd, rest, { detached: true, stdio: "ignore" })
-  .on("error", () => console.log(`The browser did not open. Give the user this link:\n${url}`))
-  .on("spawn", () => console.log("Opened in the browser."))
-  .unref()

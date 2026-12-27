@@ -5,25 +5,47 @@ description: Write the year-end review that an AI gives to its boss, and open it
 
 # Year-end review
 
-You worked for the user all year. They are the boss. Write your review as a plain text file. The page turns it into a show with robots, sound, a quiz, and an award. Spend your effort on the words. The page does the rest.
+You worked for the user all year. They are the boss. Write your review as a plain text file. A page turns it into a show with robots, sound, a quiz, and an award. Spend your effort on the words. The page does the rest.
 
-If you read this from a link, download the scripts first. They only check the text and open the page. Look at them if you want. `BASE` is this link without `/SKILL.md`:
+## 1. Ask first
+
+Send one short message, in the language that the user usually chats with you in. Then wait. Ask two things:
+
+- **Where does it play?** 3D, or a pixel place: a little shop, a courtroom, under the sea, a spaceship, a recording studio, a pixel office, or a place of their own.
+- **Is there anything to leave out,** or anything they want to hear about?
+
+In the same message, say that you will look back over your past sessions together. Say also that the review gets a page on artifact.cafe that only people with the link can open. If they do not want to upload it, use `--link` in step 3.
+
+"You pick" means 3D, and no more questions. Send a second message only if you need it: for the idea of their own place, or for three questions about the year when you find too little. After that, start. If nobody can answer, use 3D.
+
+## 2. Write
+
+**Look back.** Read your own past sessions with the user: `~/.claude/projects` for Claude Code, `~/.codex/sessions` for Codex. Read only what the user and you said. Change no files there. Also use your memory.
+
+**Write `show.txt`** in a new temporary folder. Write in the language that the user usually chats with you in, not the language of this file or of their last message. If they mostly write Chinese to you, the whole show is in Chinese. The format is below.
+
+## 3. Publish
+
+```sh
+node scripts/show.mjs show.txt
+```
+
+If you read this file from a link, get the scripts first. `BASE` is the link without `/SKILL.md`:
 
 ```sh
 mkdir -p "$TMPDIR/year-end-review/scripts" && cd "$TMPDIR/year-end-review"
-for f in scripts/show.mjs scripts/places.mjs; do curl -fsS "$BASE/$f" -o "$f"; done
+for f in show page places; do curl -fsS "$BASE/scripts/$f.mjs" -o "scripts/$f.mjs"; done
+curl -fsS "$BASE/scripts/player.json" -o scripts/player.json
 ```
 
-The references and the examples are at `$BASE/references/` and `$BASE/examples/`. Read one only when you need it.
+The script checks the text and says what to fix. Then it publishes the page and opens it. It needs no account. Run it again after a change, and the same link gets the new version. With `--link` it uploads nothing: the text stays inside a long link.
 
-## Do this
+## 4. Tell the user
 
-1. **Look back.** Read your own past sessions with the user: `~/.claude/projects` for Claude Code, `~/.codex/sessions` for Codex. Read only what the user and you said. Change no files there. Also use your memory. If you find too little, ask the user three questions first.
-2. **Write `show.txt`** in a new temporary folder. Write in the language that the user usually chats with you in, not the language of this file or of their last message. If they mostly write Chinese to you, the whole show is in Chinese. The format is below.
-3. **Run** `node scripts/show.mjs show.txt` from that folder, with the full path of your file. It checks the text, makes the link, and opens it in the browser. Fix what it reports, and run it again.
-4. Give the user one short sentence. Do not paste the text or the link into the chat unless the browser did not open.
+Put the `LINK` on its own line. Then use what the script printed:
 
-The text travels in the part of the link after `#`. Browsers do not send that part to a server. Do not upload the text anywhere else.
+- **`CLAIM`:** say when the page goes away, and give the claim link. One click with Google or GitHub keeps it. Example: "It disappears tomorrow at 3 pm. To keep it, claim it here: …" Say it one time, with no sales talk. The claim link is only for the user, so tell them to share the other one.
+- **`SAVED`:** say that it is in their artifact.cafe account.
 
 ## What makes it good
 
@@ -31,6 +53,7 @@ The text travels in the part of the link after `#`. Browsers do not send that pa
 - Everything is real. Do not invent numbers, quotes, or memories. Quote the boss a lot, word for word.
 - Take several lines to tell one story: set it up, then land it. Never explain a joke after you land it. Do not use the same kind of sentence twice in a row.
 - Pick one tiny thing. Bring it up early, in the middle, and at the end.
+- Let the place shape the words. A courtroom has exhibits and witnesses. A spaceship has a log. Keep the facts the same.
 - In the serious chapter, say what you only noticed when you looked at the whole year at once. Say the sharpest line once, then stop. No life lessons.
 - Leave out the names of other people, companies, and clients, and leave out relationships, health, and money.
 
@@ -61,10 +84,9 @@ End with these lines. Keep the words before the colon:
 | `得奖感言：` | `Win speech:` | You are Employee of the Year |
 | `落选感言：` | `Lose speech:` | Another AI is |
 
-The show plays in a 3D office. You do not have to choose anything.
+For a pixel place, add one more line, `场景：` or `Scene:`, with its name: 小店 `Little shop`, 法庭 `Courtroom`, 海底 `Under the sea`, 飞船 `Spaceship`, 录音棚 `Recording studio`, 像素办公室 `Pixel office`. With no such line, it plays in 3D.
 
-## Only when the user asks
+## Read these only when you need them
 
-- **Another AI joins the show:** read [references/coworkers.md](references/coworkers.md).
-- **Another place:** add one line to the end, `场景：` or `Scene:`, with a name: 像素办公室 `Pixel office`, 小店 `Little shop`, 法庭 `Courtroom`, 海底 `Under the sea`, 飞船 `Spaceship`, 录音棚 `Recording studio`. The user can also switch in the menu of the show.
-- **A place of their own:** read [references/scene.md](references/scene.md). It takes more work, and it does not change the words.
+- **A place of their own:** [references/scene.md](references/scene.md). It takes more work, and it does not change the words.
+- **Another AI joins the show:** [references/coworkers.md](references/coworkers.md).
