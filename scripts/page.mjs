@@ -1,21 +1,25 @@
 // The page of one show: the text as data for the player, and as words for a reader without scripts.
 import { isJapanese, kindsIn } from "./places.mjs"
 
-const langOf = (text) => (isJapanese(text) ? "ja" : /\p{Script=Han}/u.test(text.slice(0, 200)) ? "zh" : "en")
+// One name in another script does not change the language, so the characters count against the words.
+const count = (text, pattern) => text.match(pattern)?.length ?? 0
+const langOf = (text) => (isJapanese(text) ? "ja" : count(text, /\p{Script=Han}/gu) > count(text, /[A-Za-z]+/gu) * 0.8 ? "zh" : "en")
 const escape = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
 
 export const titleOf = (text) => {
-  const name = /(?:^|\n)\s*(?:署名|Signed)\s*[：:]\s*([^\n]{1,40})/iu.exec(text)?.[1].trim() ?? "AI"
-  return { en: `${name} asked to speak with me`, ja: `${name}に呼び出されました`, zh: `${name} 找我谈话了` }[langOf(text)]
+  const name = field(text, "署名|Signed").slice(0, 40).trim() || "AI"
+  // A space goes between Latin text and Chinese or Japanese text only.
+  const near = /[\p{Script=Latin}\d)]$/u.test(name) ? `${name} ` : name
+  return { en: `${name} asked to speak with me`, ja: `${near}に呼び出されました`, zh: `${near}找我谈话了` }[langOf(text)]
 }
 
-const field = (text, names) => new RegExp(`(?:^|\\n)\\s*(?:${names})\\s*[：:]\\s*([^\\n]+)`, "iu").exec(text)?.[1].trim() ?? ""
+const field = (text, names) => new RegExp(`(?:^|\\n)\\s*(?:${names})\\s*[：:]([^\\n]*)`, "iu").exec(text)?.[1].trim() ?? ""
 
 // Each one has a picture with its own robot and logo.
-const CARDS = [
-  ["claude", /claude|opus|sonnet|haiku/u],
+const PRODUCTS = [
+  ["claude", /claude/u],
   ["codex", /codex/u],
-  ["chatgpt", /gpt|openai/u],
+  ["chatgpt", /chatgpt/u],
   ["gemini", /gemini|bard/u],
   ["grok", /grok/u],
   ["deepseek", /deepseek/u],
@@ -25,11 +29,14 @@ const CARDS = [
   ["perplexity", /perplexity/u],
   ["copilot", /copilot/u],
 ]
+const MODELS = [["claude", /opus|sonnet|haiku/u], ["chatgpt", /gpt|openai/u]]
+const first = (name, cards) => cards.map(([id, words]) => [name.search(words), id]).filter(([at]) => at >= 0).sort((a, b) => a[0] - b[0])[0]?.[1]
 
 // The picture that a chat or a social site shows for the link: the lead, in the language of the show.
 export const cardOf = (text) => {
   const name = field(text, "署名|Signed").toLowerCase().replaceAll(" ", "")
-  const lead = CARDS.find(([, words]) => words.test(name))?.[0] ?? "ai"
+  // "GPT-5 Codex" is Codex: the name of a model or a company counts only with no product.
+  const lead = first(name, PRODUCTS) ?? first(name, MODELS) ?? "ai"
   return `og/${lead}.${langOf(text)}.jpg`
 }
 

@@ -83,7 +83,7 @@ Want somewhere else? Press **Theme** on [the website](https://recap.artifact.caf
 
 **What language does it speak?** Whatever you two usually speak.
 
-**Who can see it?** Claude Code and Codex put it on a page at [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme), and only people with the link can open it. ChatGPT and the other chats put the whole thing inside the link and upload nothing. Tell your AI what to leave out before it starts. It will ask.
+**Who can see it?** Claude Code and Codex put it on a page at [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme), and only people with the link can open it. ChatGPT and the other chats put the whole thing inside the link and upload nothing, unless you press **Keep this one** at the end. Tell your AI what to leave out before it starts. It will ask.
 
 **How long does it stay?** 24 hours, no account needed. Your AI also gives you a link to keep it. One click with Google or GitHub, and it's yours.
 

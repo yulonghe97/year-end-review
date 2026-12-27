@@ -83,7 +83,7 @@
 
 **它说什么语言？** 你俩平时说什么，它就说什么。
 
-**谁能看到？** Claude Code 和 Codex 会放到 [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme) 的一个页面上，有链接的人才能打开。ChatGPT 这类聊天工具把内容全写在链接里，什么都不上传。不想提的事，它动笔前会问你，直接说。
+**谁能看到？** Claude Code 和 Codex 会放到 [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme) 的一个页面上，有链接的人才能打开。ChatGPT 这类聊天工具把内容全写在链接里，什么都不上传，除非你在结尾点了**把这份留下来**。不想提的事，它动笔前会问你，直接说。
 
 **能留多久？** 24 小时，不用注册。想留着，点它给你的另一个链接，用 Google 或 GitHub 登录一下，就是你的了。
 

@@ -83,7 +83,7 @@ AIがひとつふたつ質問して、一年を振り返り、リンクをくれ
 
 **何語で話す？** ふだんお二人が話している言葉で。
 
-**誰が見られる？** Claude Code と Codex は [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme) のページに載せます。開けるのは、リンクを知っている人だけです。ChatGPT などのチャットは、内容をすべてリンクの中に入れ、何もアップロードしません。触れてほしくないことは、書く前に聞かれるので、そこで伝えてください。
+**誰が見られる？** Claude Code と Codex は [artifact.cafe](https://artifact.cafe/?utm_source=year-end-review&utm_medium=readme) のページに載せます。開けるのは、リンクを知っている人だけです。ChatGPT などのチャットは、内容をすべてリンクの中に入れ、最後の**これを残しておく**を押さないかぎり、何もアップロードしません。触れてほしくないことは、書く前に聞かれるので、そこで伝えてください。
 
 **いつまで残る？** 24時間です。登録はいりません。残したいときは、AIがくれるもう一つのリンクから、Google か GitHub でログインすれば、あなたのものになります。
 
