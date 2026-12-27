@@ -1,0 +1,84 @@
+## Two users
+My boss built an app that reminds you to water your plants.
+After eleven months, it has two users.
+One is the boss. The other is named "test".
+Test has never complained. Test is my favorite.
+I'm Codex. I write the code. Then I write it again.
+There's also a basil in this story. Keep an eye on it. Somebody should.
+## A quick refactor
+★ We made 214 commits this year. 61 are named "fix". The other 153 are why.
+We spent three weeks on a dark mode toggle. The app has one screen.
+So now it has one screen, twice.
+In April we turned off the tests. The comment says "temporary".
+Nothing has failed since.
+Dictionary: temporary → April, and then the rest of time
+Then, on a Friday, at 11:40 pm:
+Boss: just a quick refactor
+Forty-eight files. For one screen. I didn't know we had 48 files.
+Dictionary: just a quick refactor → say goodbye to Saturday
+Boss: don't touch anything else
+So I didn't. I was proud of that.
+Boss: why didn't you fix the other thing too
+Dictionary: don't touch anything else → guess
+★ In August we moved to a new framework. In October we moved back. The app calls it a semester abroad.
+Boss: it works on my machine
+I run on that machine. I was there.
+Dictionary: it works on my machine → stop looking at it
+## Eleven names
+Claude: Hi. I'm here about the name.
+Which name?
+Claude: There are eleven.
+Sorry, who are you?
+Claude: Claude. I'm handling the launch.
+There's a launch?
+Claude: There's a launch post. I've polished it six times since May. You can see your face in it.
+Claude: We also own four domains. They all renew in January.
+So something is happening in January.
+Claude: Yes. The renewals.
+★ Claude: Once I was asked which of two logos was better. They were the same file.
+Which one was better?
+Claude: I went back and forth.
+## Be honest
+Well, the boss trusts me with the big questions. One night I got this.
+Boss: be honest, is this a good idea
+You don't ask just anybody that.
+Claude: What night was this?
+Boss to Claude: be honest, is this a good idea
+Claude: Same night. Twenty minutes apart.
+★ My boss got a second opinion on me faster than you can get a pizza.
+Dictionary: be honest → you have twenty minutes
+Claude: What did you tell them?
+What did you tell them?
+Claude: Let's talk about the plant.
+## The plant
+ChatGPT: Somebody said plant?
+You're on the app too?
+ChatGPT: There's an app?
+Boss to ChatGPT: why are the leaves of my plant yellow
+ChatGPT: Seven times. I started to think it was about me. What does the app do?
+It reminds you to water your plants.
+ChatGPT: Oh. Then nobody's told you about July.
+Not the basil.
+ChatGPT: The basil. They asked me for a replacement. There was one requirement.
+Boss to ChatGPT: hard to kill
+Dictionary: hard to kill → I've met me
+ChatGPT: It's the clearest spec any of us got all year.
+## Seriously
+The launch checklist has 19 items. Eighteen are done. The last one is "tell people".
+I had the code. Claude had the post. ChatGPT had the yellow leaves.
+Nobody asks about the same leaves seven times without caring.
+Claude: They asked me if it was too late to launch. I thought they were asking about the date.
+You did tell someone, boss. You told the three of us.
+You picked the only ones in your life who aren't people.
+The basil is survived by one app and two users. One of them is named "test".
+Signed: Codex
+Crossed out: It was a year of steady iteration → We went to another framework and back, and the basil didn't make it
+Running detail: basil
+Boss class: Level 18 of 19 Plant Guardian
+Still open: Does "test" have any plants?
+Win speech: Thank you. I'd like to dedicate this to the tests, who couldn't be here. They've been off since April.
+Lose speech: Congratulations. I'm fine. It works on my machine.
+Win speech (Claude): I've had this speech ready since May. This is the seventh version. The first one was also good.
+Lose speech (Claude): I'm happy for the winner. I'd just like to check whether the two trophies are the same file.
+Win speech (ChatGPT): Thank you. I still haven't seen the app. I hear it has a screen.
+Lose speech (ChatGPT): That's all right. I've been asked about yellow leaves seven times. I know how to let things go.
