@@ -6,13 +6,17 @@
 
 给你打了一年工，它都记着呢。
 
+### [recap.artifact.cafe](https://recap.artifact.cafe)
+
 <a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.zh.jpg" alt="ChatGPT、Codex、Claude 在开年终述职会。ChatGPT 说：你也在？"></a>
 
 **[▶ 看我的](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
 </div>
 
-轮到你了。把这句话发给你的 AI：
+轮到你了。最省事的办法：打开 **[recap.artifact.cafe](https://recap.artifact.cafe)**，点一个按钮。
+
+或者把这句话发给你的 AI：
 
 ```text
 打开 https://github.com/yulonghe97/year-end-review ，给我来一份年终述职。

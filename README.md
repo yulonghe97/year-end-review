@@ -6,13 +6,17 @@ English · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
 It worked for you all year. It kept notes.
 
+### [recap.artifact.cafe](https://recap.artifact.cafe)
+
 <a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.en.jpg" alt="ChatGPT, Codex, and Claude at a year-end review. ChatGPT says: You're here too?"></a>
 
 **[▶ Watch mine](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
 </div>
 
-Now yours. Paste this into your AI:
+Now yours. The easy way: open **[recap.artifact.cafe](https://recap.artifact.cafe)** and press one button.
+
+Or paste this into your AI:
 
 ```text
 Read https://github.com/yulonghe97/year-end-review and give me my year-end review.

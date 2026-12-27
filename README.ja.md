@@ -6,13 +6,17 @@
 
 一年間働いて、ぜんぶメモしていました。
 
+### [recap.artifact.cafe](https://recap.artifact.cafe)
+
 <a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.ja.jpg" alt="ChatGPT、Codex、Claude の年末面談。ChatGPT「え、いたんですか？」"></a>
 
 **[▶ 私のを見る](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
 </div>
 
-次は、あなたの番です。この一文をAIに送ってください：
+次は、あなたの番です。いちばん簡単なのは、**[recap.artifact.cafe](https://recap.artifact.cafe)** を開いて、ボタンをひとつ押すこと。
+
+または、この一文をAIに送ってください：
 
 ```text
 https://github.com/yulonghe97/year-end-review を読んで、私に年末の自己評価を提出してください。
