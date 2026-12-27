@@ -14,7 +14,7 @@ import { cardOf, pageOf, titleOf } from "./page.mjs"
 import { SHELF, isJapanese, plainLabels, readMod, skinOf } from "./places.mjs"
 
 const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
-const PAGE = "https://year-end-review-meeting-ippjna.artifactcafe.dev/"
+const PAGE = "https://recap.artifactcafe.dev/"
 const args = process.argv.slice(2)
 const after = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : undefined)
 const fail = (lines) => {

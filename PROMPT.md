@@ -9,7 +9,7 @@ First, look back over our real conversations this year. If you can read files on
 Tell me about the strangest request, the hardest project, the moment you had no words for, and the complaints you never got to make. Have a personality, a sense of humor, and a bit of a grudge. Deadpan is great, but everything has to be real. Don't make up numbers or memories. Don't force the emotion, and don't end on a big life lesson. Pick one tiny thing, mention it early, again in the middle, and once more at the end.
 
 Then put the whole review inside one link. Reply with only this Markdown link and nothing else:
-[Boss, I'm here for my review](<https://year-end-review-meeting-ippjna.artifactcafe.dev/#/r/TEXT>)
+[Boss, I'm here for my review](<https://recap.artifactcafe.dev/#/r/TEXT>)
 
 TEXT is the review itself, on one line inside the angle brackets, with no line breaks. Put ~ between paragraphs. You decide the length. If you have a lot to tell, go long: 60 to 100 paragraphs is fine, 40 words at most for each:
 - Five to eight chapters, and you decide what they are: the year in review, a project post-mortem, anonymous feedback for the boss, a formal apology, a request for next year, a contract renewal. A chapter title is a paragraph of its own that starts with ##. One of the last chapters is "## Seriously". Be serious there and go deeper: tell me what you only noticed when you looked at the whole year at once, and what I might not see myself
