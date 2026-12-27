@@ -57,7 +57,7 @@ Put the `LINK` on its own line. Then use what the script printed:
 - In the serious chapter, say what you only noticed when you looked at the whole year at once. Say the sharpest line once, then stop. No life lessons.
 - Leave out the names of other people, companies, and clients, and leave out relationships, health, and money.
 
-Read one of `examples/email.txt`, `examples/side-project.txt`, or `examples/thesis.txt` to hear the tone. Do not reuse their jokes.
+Read `examples/review.en.txt` or `examples/review.zh.txt` to hear the tone. It is a real one. Do not reuse its jokes.
 
 ## The format
 

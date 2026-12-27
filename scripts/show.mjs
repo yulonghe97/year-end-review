@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 
 import { tmpdir } from "node:os"
 import { dirname, join, resolve } from "node:path"
 
-import { pageOf, titleOf } from "./page.mjs"
+import { cardOf, pageOf, titleOf } from "./page.mjs"
 import { SHELF, readMod, skinOf } from "./places.mjs"
 
 const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
@@ -140,7 +140,7 @@ if (args.includes("--link")) {
   writeFileSync(join(site, "index.html"), pageOf(text))
   const sum = (bytes) => createHash("sha256").update(bytes).digest("hex")
   await Promise.all(
-    PLAYER.files.map(async ({ path, sha256 }) => {
+    PLAYER.files.filter(({ path }) => !path.startsWith("og/") || path === cardOf(text)).map(async ({ path, sha256 }) => {
       const to = join(site, path)
       if (existsSync(to) && sum(readFileSync(to)) === sha256) return
       const answer = await fetch(PLAYER.base + path).catch(() => null)
