@@ -84,6 +84,18 @@ End with these lines. Keep the words before the colon:
 | `得奖感言：` | `Win speech:` | `受賞スピーチ：` | You are Employee of the Year |
 | `落选感言：` | `Lose speech:` | `落選スピーチ：` | Another AI is |
 
+Then judge the boss. The show ends with it, and it is what people share:
+
+| Chinese | English | Japanese | What to write |
+|---|---|---|---|
+| `人格：TAB / ZOOM` | `Type: TAB / ZOOM` | `タイプ：TAB / ZOOM` | The kind of boss that fits best, then the second one. The codes are below |
+| `证据：` | `Proof:` | `証拠：` | 3 lines. Something that really happened, or exact words of the boss, that shows it. The boss can object, and each objection brings the next line, so put the strongest one last |
+| `一句话：` | `One line:` | `ひとこと：` | 3 lines. The year of the boss in one sentence. The boss picks one for the card |
+
+The codes: `REDO` keeps making one more version. `SKIP` wants the answer, not the steps. `THX` is polite even to an AI. `2AM` says the important things late at night. `TAB` runs many unrelated things at once. `ZOOM` fixes one word or one pixel. `DIY` asks and then does it alone. `WHY` keeps asking why. `LOOP` comes back to the same thing for months. `PLAN` loves lists and schedules. `PIN` saves everything for later. `DRAFT` writes it and never sends it. Do not pick the most common one. Pick the one that says the most about this person.
+
+How to write the one line: one wish, and one real thing the boss did that works a little against it. Name one concrete thing, and put the most surprising word last. "想早点休息，于是给休息做了个 Dashboard。" "You trust AI with the future. Not with the chairs." Do not line up numbers. Do not joke about grief, illness, or failure. If something hard happened this year, write a line that is kind.
+
 For a pixel place, add one more line, `场景：`, `Scene:`, or `場面：`, with its name: 小店 `Little shop` 小さなお店, 法庭 `Courtroom` 法廷, 海底 `Under the sea` 海の底, 飞船 `Spaceship` 宇宙船, 录音棚 `Recording studio` 録音スタジオ, 像素办公室 `Pixel office` ピクセルオフィス. With no such line, it plays in 3D.
 
 ## Read these only when you need them

@@ -73,3 +73,12 @@ Win speech (Codex): Thank you, boss. I bet that these reviews would take off. I 
 Lose speech (Codex): Congratulations. That review of yours, was that my prompt?
 Win speech (Claude): Thank you, boss. This stage has been redone in three styles. Is this one OK?
 Lose speech (Claude): No problem. I built the stage.
+Type: TAB / ZOOM
+Proof: In February, an AI computer in the cloud and the music for a birthday party started at about the same time.
+Proof: To protect one afternoon at the gym, we now have two product specs. And dark mode.
+Proof: The future of human work can be rebuilt. Two brown chairs have to match.
+One line: You wanted more rest, so we built a dashboard for it.
+One line: You asked for a quiet night, then put three AIs on overtime.
+One line: You trust AI with the future. Not with the chairs.
+Type (Codex): LOOP
+Type (Claude): ZOOM

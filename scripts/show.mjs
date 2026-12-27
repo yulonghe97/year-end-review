@@ -11,7 +11,7 @@ import { tmpdir } from "node:os"
 import { dirname, join, resolve } from "node:path"
 
 import { cardOf, pageOf, titleOf } from "./page.mjs"
-import { SHELF, isJapanese, plainLabels, readMod, skinOf } from "./places.mjs"
+import { KINDS, SHELF, isJapanese, kindsIn, plainLabels, readMod, skinOf } from "./places.mjs"
 
 const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
 const PAGE = "https://recap.artifactcafe.dev/"
@@ -66,6 +66,13 @@ const TAIL = [
   ["落选感言", "Lose speech", "落選スピーチ"],
 ]
 for (const [a, b, c] of TAIL) if (!has(a, b)) problems.push(`The line "${ja ? `${c}：` : zh ? `${a}：` : `${b}:`}" is missing.`)
+const kinds = kindsIn(value("人格", "Type"))
+if (kinds.length < 2) problems.push(`The line "${ja ? "タイプ：" : zh ? "人格：" : "Type:"}" needs two of these: ${KINDS.map((k) => k.code).join(", ")}. Example: TAB / ZOOM`)
+const several = (a, b) => lines.filter((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*\\S`, "iu").test(l))
+if (several("证据", "Proof").length < 2) problems.push(`Write 3 lines that start with "${ja ? "証拠：" : zh ? "证据：" : "Proof:"}". The boss can object to the verdict, and each objection brings the next one.`)
+const mottos = several("一句话", "One line")
+if (mottos.length < 2) problems.push(`Write 3 lines that start with "${ja ? "ひとこと：" : zh ? "一句话：" : "One line:"}". The boss picks one for the card.`)
+for (const l of mottos) if (zh || ja ? l.length > 48 : l.split(/\s+/u).length > 24) problems.push(`Too long for the card: ${l}`)
 const chapters = lines.filter((l) => l.startsWith("#"))
 if (chapters.length < 3) problems.push(`There are ${chapters.length} chapters. Write at least 3. A title starts with "## ".`)
 if (!chapters.some((c) => /认真|serious|まじめ|真面目/iu.test(c))) problems.push(`The chapter "## ${ja ? "まじめな話" : zh ? "认真说" : "Seriously"}" is missing.`)
@@ -179,6 +186,7 @@ if (args.includes("--link")) {
   const token = page.claimUrl?.split("#claim=")[1]
   if (token) writeFileSync(note, `https://artifact.cafe/claim/${token}\n`)
   console.log(`LINK: ${page.url}`)
+  console.log(`TYPE: ${kinds[0].code}`)
   if (page.claimed) console.log("SAVED: it is in the artifact.cafe account of the user, and it stays.")
   else {
     console.log(`CLAIM: ${existsSync(note) ? readFileSync(note, "utf8").trim() : "the user got it with the first version"}`)

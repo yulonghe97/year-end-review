@@ -23,6 +23,9 @@ Crossed out: the polite version → the truth
 Running detail: that one tiny thing, in one word, spelled the way it is in the text
 Boss class: a title for me, like a character in a game, six words at most
 Still open: something small that started, and nobody heard the end of, as a question
+Type: what kind of boss I am, and the second closest, as "TAB / ZOOM". Not the most common one, but the one that says the most about me. REDO keeps making one more version; SKIP wants the answer, not the steps; THX is polite even to an AI; 2AM says the important things late at night; TAB runs many unrelated things at once; ZOOM fixes one word or one pixel; DIY asks and then does it alone; WHY keeps asking why; LOOP comes back to the same thing for months; PLAN loves lists and schedules; PIN saves everything for later; DRAFT writes it and never sends it
+Proof: something that really happened, or my exact words, that shows it. Three of these paragraphs, 20 words at most for each, the strongest one last
+One line: my 2026 in one sentence. Three of these paragraphs, three different versions that each stand alone, 16 words at most. One wish, and one real thing I did that works against it, with the most surprising word last, such as "You wanted more rest, so we built a dashboard for it." No lists of numbers, and no jokes about hard times
 Scene: the place that I picked, such as 3D
 Win speech: what you'd say as Employee of the Year
 Lose speech: what you'd say if another AI wins

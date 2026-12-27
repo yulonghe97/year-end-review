@@ -1,5 +1,5 @@
 // The page of one show: the text as data for the player, and as words for a reader without scripts.
-import { isJapanese } from "./places.mjs"
+import { isJapanese, kindsIn } from "./places.mjs"
 
 const langOf = (text) => (isJapanese(text) ? "ja" : /\p{Script=Han}/u.test(text.slice(0, 200)) ? "zh" : "en")
 const escape = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
@@ -33,10 +33,11 @@ export const cardOf = (text) => {
   return `og/${lead}.${langOf(text)}.jpg`
 }
 
-// The title of the boss, and the first line that is safe to show a friend.
+// What kind of boss it is, and the year in one line.
 const about = (text) => {
-  const line = text.split("\n").find((l) => l.startsWith("★"))?.replace(/^★\s*/u, "") ?? ""
-  return [field(text, "老板职业|Boss class"), line].filter(Boolean).join(langOf(text) === "en" ? " | " : "｜").slice(0, 200)
+  const kind = kindsIn(field(text, "人格|Type"))[0]
+  const line = field(text, "一句话|One line") || (text.split("\n").find((l) => l.startsWith("★"))?.replace(/^★\s*/u, "") ?? "")
+  return [kind ? `${kind.code} ${kind[langOf(text)][0]}` : field(text, "老板职业|Boss class"), line].filter(Boolean).join(langOf(text) === "en" ? " | " : "｜").slice(0, 200)
 }
 
 export const pageOf = (text) => {

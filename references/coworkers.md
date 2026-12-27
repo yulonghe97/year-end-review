@@ -33,5 +33,8 @@ New kinds of lines:
 | A coworker talks | `Codex：我这边是真快。` | `Codex: Mine was actually done.` | `Codex：こちらは本当に終わっています。` |
 | The boss talked to a coworker | `老板对 Codex：先写死` | `Boss to Codex: hardcode it` | `ボスから Codex へ：とりあえず直書きで` |
 | Speeches of a coworker | `得奖感言（Codex）：` `落选感言（Codex）：` | `Win speech (Codex):` `Lose speech (Codex):` | `受賞スピーチ（Codex）：` `落選スピーチ（Codex）：` |
+| What kind of boss the coworker sees | `人格（Codex）：LOOP` | `Type (Codex): LOOP` | `タイプ（Codex）：LOOP` |
+
+Let each coworker judge for itself. It is better when they disagree: the show then says "Codex disagrees", and the card shows both.
 
 Then run `node scripts/show.mjs show.txt` again. The same link gets the new version.
