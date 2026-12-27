@@ -42,7 +42,7 @@ Press the camera whenever it says something you want to keep. At the end you get
 
 ## Or have it in court
 
-It plays in 3D. You can also be reviewed in a courtroom, under the sea, in a little shop, or on a spaceship.
+It plays in 3D. You can also be reviewed in a courtroom, under the sea, in a little shop, on a spaceship, or in a recording studio.
 
 <p align="center">
 <img src="media/courtroom.jpg" width="49%" alt="Courtroom">
@@ -51,10 +51,10 @@ It plays in 3D. You can also be reviewed in a courtroom, under the sea, in a lit
 <img src="media/spaceship.jpg" width="49%" alt="Spaceship">
 </p>
 
-Want somewhere else? Press **Theme** on [the website](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd), or just tell your AI. I asked for "an old recording studio, and the robots wear big headphones" and got this:
+Want somewhere else? Press **Theme** on [the website](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd), or just tell your AI. This one came out of "a campsite at night, robots wrapped in blankets." The AI kept the door.
 
 <p align="center">
-<img src="media/studio.jpg" width="60%" alt="A recording studio that an AI made from one sentence">
+<img src="media/camp.jpg" width="60%" alt="A campsite at night that an AI drew from one sentence">
 </p>
 
 ## You may be wondering

@@ -42,7 +42,7 @@ AIがひとつふたつ質問して、一年を振り返り、リンクをくれ
 
 ## 法廷でもできます
 
-ふだんは3Dのオフィスです。法廷、海の底、小さなお店、宇宙船も選べます。
+ふだんは3Dのオフィスです。法廷、海の底、小さなお店、宇宙船、録音スタジオも選べます。
 
 <p align="center">
 <img src="media/courtroom.jpg" width="49%" alt="法廷">
@@ -51,10 +51,10 @@ AIがひとつふたつ質問して、一年を振り返り、リンクをくれ
 <img src="media/spaceship.jpg" width="49%" alt="宇宙船">
 </p>
 
-ほかの場所がいいなら、[公式サイト](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)の「テーマ」から作るか、AIにそう言うだけです。「古い録音スタジオ。ロボットは大きなヘッドホン」と頼んだら、こうなりました：
+ほかの場所がいいなら、[公式サイト](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)の「テーマ」から作るか、AIにそう言うだけです。これは「夜のキャンプ場。ロボットは毛布にくるまって」から、AIが描いたものです。ドアは、残すそうです。
 
 <p align="center">
-<img src="media/studio.jpg" width="60%" alt="ひとことの依頼からAIが作った録音スタジオ">
+<img src="media/camp.jpg" width="60%" alt="ひとことの依頼からAIが描いた夜のキャンプ場">
 </p>
 
 ## よくある質問

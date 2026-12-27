@@ -42,7 +42,7 @@
 
 ## 换个地方谈也行
 
-默认是 3D 的办公室。也可以去法庭、海底、小店、飞船。
+默认是 3D 的办公室。也可以去法庭、海底、小店、飞船、录音棚。
 
 <p align="center">
 <img src="media/courtroom.jpg" width="49%" alt="法庭">
@@ -51,10 +51,10 @@
 <img src="media/spaceship.jpg" width="49%" alt="飞船">
 </p>
 
-都不想要？在[官网](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)右上角点「换场景」自己做一个，或者直接跟你的 AI 说。我说了一句「老录音棚，机器人都戴大耳机」，它就画了这个：
+都不想要？在[官网](https://artifact.cafe/a/your-ai-would-like-a-word-ai-7tlidd)右上角点「换场景」自己做一个，或者直接跟你的 AI 说。下面这个，就是 AI 照着「夜里的露营地，机器人都裹着毛毯」画的。门它没舍得拆。
 
 <p align="center">
-<img src="media/studio.jpg" width="60%" alt="AI 照一句话画出来的录音棚">
+<img src="media/camp.jpg" width="60%" alt="AI 照一句话画出来的夜间露营地">
 </p>
 
 ## 你可能想问

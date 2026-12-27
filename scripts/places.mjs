@@ -73,13 +73,17 @@ var readMod = (raw) => {
   });
   const word = (v, max) => typeof v === "string" ? v.slice(0, max) : void 0;
   const said = isObject(x.words) ? { hold: word(x.words.hold, 14), stamp: word(x.words.stamp, 12) } : void 0;
+  const far = artOf(x.far, 60, 36);
   return {
+    ...typeof x.coat === "string" && HEX.test(x.coat) ? { coat: x.coat } : {},
     desk,
+    ...far ? { far } : {},
     floor,
     hat,
     ...item ? { item } : {},
     name: word(x.name, 20),
     props,
+    ...x.room === "wide" || x.room === "outside" ? { room: x.room } : {},
     sky,
     wall,
     wallLow: typeof x.wallLow === "string" && HEX.test(x.wallLow) ? x.wallLow : wall[1] ?? "#5b4a7a",
@@ -89,7 +93,7 @@ var readMod = (raw) => {
 };
 var OFFICE = { id: "office", name: { en: "Pixel office", ja: "ピクセルオフィス", zh: "像素办公室" } };
 var STAGE = { id: "3d", name: { en: "3D", ja: "3D", zh: "3D" }, stage: "3d" };
-var SHELF = [STAGE, OFFICE, ...PLACES.map((p) => ({ id: p.id, mod: p.mod, name: { en: p.en, ja: p.ja, zh: p.zh } }))];
+var SHELF = [STAGE, OFFICE, ...PLACES.map((p) => ({ id: p.id, mod: { ...p.mod, set: p.id }, name: { en: p.en, ja: p.ja, zh: p.zh } }))];
 var placeIn = (text) => {
   const from = text.indexOf("{");
   const to = text.lastIndexOf("}");
