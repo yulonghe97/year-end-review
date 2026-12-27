@@ -11,7 +11,7 @@ import { tmpdir } from "node:os"
 import { dirname, join, resolve } from "node:path"
 
 import { cardOf, pageOf, titleOf } from "./page.mjs"
-import { SHELF, readMod, skinOf } from "./places.mjs"
+import { SHELF, isJapanese, plainLabels, readMod, skinOf } from "./places.mjs"
 
 const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
 const PAGE = "https://year-end-review-meeting-ippjna.artifactcafe.dev/"
@@ -46,33 +46,35 @@ if (place) {
 
 const file = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--scene")
 if (!file) fail(["Give the path of show.txt."])
-let lines = readFileSync(file, "utf8")
+// A show in Japanese gets the English words before its colons, which the player reads.
+let lines = plainLabels(readFileSync(file, "utf8"))
   .split("\n")
   .map((l) => l.trim())
   .filter(Boolean)
 const zh = lines.some((l) => /^(?:署名|老板|词典)/u.test(l)) || (/\p{Script=Han}/u.test(lines.slice(0, 8).join("")) && !/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(lines.join("")))
+const ja = isJapanese(lines.join("\n"))
 const has = (a, b) => lines.some((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*\\S`, "iu").test(l))
 const value = (a, b) => lines.map((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*(.+)$`, "iu").exec(l)?.[1]).find(Boolean) ?? ""
 
 const problems = []
 const TAIL = [
-  ["署名", "Signed"],
-  ["反复出现的小事", "Running detail"],
-  ["老板职业", "Boss class"],
-  ["待跟进", "Still open"],
-  ["得奖感言", "Win speech"],
-  ["落选感言", "Lose speech"],
+  ["署名", "Signed", "署名"],
+  ["反复出现的小事", "Running detail", "何度も出てくる小ネタ"],
+  ["老板职业", "Boss class", "ボスの肩書き"],
+  ["待跟进", "Still open", "続きが気になること"],
+  ["得奖感言", "Win speech", "受賞スピーチ"],
+  ["落选感言", "Lose speech", "落選スピーチ"],
 ]
-for (const [a, b] of TAIL) if (!has(a, b)) problems.push(`The line "${zh ? `${a}：` : `${b}:`}" is missing.`)
+for (const [a, b, c] of TAIL) if (!has(a, b)) problems.push(`The line "${ja ? `${c}：` : zh ? `${a}：` : `${b}:`}" is missing.`)
 const chapters = lines.filter((l) => l.startsWith("#"))
 if (chapters.length < 3) problems.push(`There are ${chapters.length} chapters. Write at least 3. A title starts with "## ".`)
-if (!chapters.some((c) => /认真|serious/iu.test(c))) problems.push(`The chapter "## ${zh ? "认真说" : "Seriously"}" is missing.`)
+if (!chapters.some((c) => /认真|serious|まじめ|真面目/iu.test(c))) problems.push(`The chapter "## ${ja ? "まじめな話" : zh ? "认真说" : "Seriously"}" is missing.`)
 if (lines.some((l) => l.includes("~"))) problems.push('Take out the character "~". The link uses it between the lines.')
 if (!lines.some((l) => /^(?:老板|Boss)(?:对|\s*to\b)?[^：:]{0,16}[：:]/iu.test(l))) problems.push("Quote the boss at least one time.")
 const words = lines.filter((l) => /^(?:词典|Dictionary)\s*[：:]/iu.test(l))
 if (words.length < 4) problems.push(`There are ${words.length} dictionary lines. Write at least 4, so the quiz works.`)
 if (words.some((l) => !/→|->|=>/u.test(l))) problems.push("Each dictionary line needs an arrow: said → meant.")
-const long = lines.filter((l) => !l.startsWith("#") && (zh ? l.length > 110 : l.split(/\s+/u).length > 60))
+const long = lines.filter((l) => !l.startsWith("#") && (zh || ja ? l.length > 110 : l.split(/\s+/u).length > 60))
 for (const l of long.slice(0, 5)) problems.push(`Too long for one screen, split it: ${l.slice(0, 40)}…`)
 const detail = value("反复出现的小事", "Running detail").replace(/[「」“”"。.]/gu, "").trim().toLowerCase()
 const times = detail ? lines.filter((l) => !/^(?:反复|Running)/iu.test(l)).join("\n").toLowerCase().split(detail).length - 1 : 0
@@ -109,7 +111,7 @@ if (scene) {
 } else {
   const asked = value("场景", "Scene")
   if (asked && !asked.startsWith("{") && skinOf(asked).id === "3d" && !/3\s*d|立体/iu.test(asked)) {
-    problems.push(`"${asked}" is not on the list. Use one of: ${SHELF.map((s) => (zh ? s.name.zh : s.name.en)).join(", ")}`)
+    problems.push(`"${asked}" is not on the list. Use one of: ${SHELF.map((s) => (ja ? s.name.ja : zh ? s.name.zh : s.name.en)).join(", ")}`)
   }
 }
 if (problems.length > 0) fail(problems)

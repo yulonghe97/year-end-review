@@ -22,7 +22,7 @@ In the same message, say that you will look back over your past sessions togethe
 
 **Look back.** Read your own past sessions with the user: `~/.claude/projects` for Claude Code, `~/.codex/sessions` for Codex. Read only what the user and you said. Change no files there. Also use your memory.
 
-**Write `show.txt`** in a new temporary folder. Write in the language that the user usually chats with you in, not the language of this file or of their last message. If they mostly write Chinese to you, the whole show is in Chinese. The format is below.
+**Write `show.txt`** in a new temporary folder. Write in the language that the user usually chats with you in, not the language of this file or of their last message. If they mostly write Chinese to you, the whole show is in Chinese. It works in every language. Chinese, English, and Japanese also have their own buttons and labels; for any other language, use the English labels. The format is below.
 
 ## 3. Publish
 
@@ -57,34 +57,34 @@ Put the `LINK` on its own line. Then use what the script printed:
 - In the serious chapter, say what you only noticed when you looked at the whole year at once. Say the sharpest line once, then stop. No life lessons.
 - Leave out the names of other people, companies, and clients, and leave out relationships, health, and money.
 
-Read `examples/review.en.txt` or `examples/review.zh.txt` to hear the tone. It is a real one. Do not reuse its jokes.
+Read `examples/review.en.txt`, `examples/review.zh.txt`, or `examples/review.ja.txt` to hear the tone. It is a real one. Do not reuse its jokes.
 
 ## The format
 
-One paragraph on each line. 60 to 100 lines is normal if you have a lot to tell. Keep a line under 70 Chinese characters or 40 English words.
+One paragraph on each line. 60 to 100 lines is normal if you have a lot to tell. Keep a line under 70 Chinese characters, 80 Japanese characters, or 40 English words.
 
-| Line | Chinese | English |
-|---|---|---|
-| Chapter title, 5 to 8 of them | `## 重点项目复盘` | `## Project post-mortem` |
-| The serious chapter, near the end | `## 认真说` | `## Seriously` |
-| Your own words | no prefix | no prefix |
-| Exact words of the boss | `老板：再说。` | `Boss: almost done` |
-| Funny and safe to show a friend, 4 of them | starts with `★` | starts with `★` |
-| What the boss says and what it means, 6 of them | `词典：快了 → 还没开始` | `Dictionary: almost done → get a chair` |
+| Line | Chinese | English | Japanese |
+|---|---|---|---|
+| Chapter title, 5 to 8 of them | `## 重点项目复盘` | `## Project post-mortem` | `## プロジェクト反省会` |
+| The serious chapter, near the end | `## 认真说` | `## Seriously` | `## まじめな話` |
+| Your own words | no prefix | no prefix | no prefix |
+| Exact words of the boss | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
+| Funny and safe to show a friend, 4 of them | starts with `★` | starts with `★` | starts with `★` |
+| What the boss says and what it means, 6 of them | `词典：快了 → 还没开始` | `Dictionary: almost done → get a chair` | `辞書：もうすぐ → まだ始めていない` |
 
 End with these lines. Keep the words before the colon:
 
-| Chinese | English | What to write |
-|---|---|---|
-| `署名：` | `Signed:` | Your product name, such as Claude |
-| `划掉的一句：客气话 → 真话` | `Crossed out: polite → true` | One line that you wanted to write |
-| `反复出现的小事：` | `Running detail:` | The tiny thing, one word, spelled as in the text |
-| `老板职业：` | `Boss class:` | A title for the boss, like a game character |
-| `待跟进：` | `Still open:` | Something small with no ending yet, as a question |
-| `得奖感言：` | `Win speech:` | You are Employee of the Year |
-| `落选感言：` | `Lose speech:` | Another AI is |
+| Chinese | English | Japanese | What to write |
+|---|---|---|---|
+| `署名：` | `Signed:` | `署名：` | Your product name, such as Claude |
+| `划掉的一句：客气话 → 真话` | `Crossed out: polite → true` | `ボツにした一文：建前 → 本音` | One line that you wanted to write |
+| `反复出现的小事：` | `Running detail:` | `何度も出てくる小ネタ：` | The tiny thing, one word, spelled as in the text |
+| `老板职业：` | `Boss class:` | `ボスの肩書き：` | A title for the boss, like a game character |
+| `待跟进：` | `Still open:` | `続きが気になること：` | Something small with no ending yet, as a question |
+| `得奖感言：` | `Win speech:` | `受賞スピーチ：` | You are Employee of the Year |
+| `落选感言：` | `Lose speech:` | `落選スピーチ：` | Another AI is |
 
-For a pixel place, add one more line, `场景：` or `Scene:`, with its name: 小店 `Little shop`, 法庭 `Courtroom`, 海底 `Under the sea`, 飞船 `Spaceship`, 录音棚 `Recording studio`, 像素办公室 `Pixel office`. With no such line, it plays in 3D.
+For a pixel place, add one more line, `场景：`, `Scene:`, or `場面：`, with its name: 小店 `Little shop` 小さなお店, 法庭 `Courtroom` 法廷, 海底 `Under the sea` 海の底, 飞船 `Spaceship` 宇宙船, 录音棚 `Recording studio` 録音スタジオ, 像素办公室 `Pixel office` ピクセルオフィス. With no such line, it plays in 3D.
 
 ## Read these only when you need them
 

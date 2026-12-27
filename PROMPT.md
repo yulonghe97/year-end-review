@@ -29,4 +29,4 @@ Lose speech: what you'd say if another AI wins
 
 Write in the language that I usually chat with you in, even if this message is in another one. If that is Chinese, write everything in Chinese, the chapter titles too. Only the words before each colon stay as they are here. Leave out other people's names, companies, clients, relationships, health, and money.
 
-Example of a finished review: [examples/review.en.txt](examples/review.en.txt), or [in Chinese](examples/review.zh.txt). Each line there is one paragraph. In the link, put `~` between them.
+Example of a finished review: [examples/review.en.txt](examples/review.en.txt), also in [Chinese](examples/review.zh.txt) and [Japanese](examples/review.ja.txt). Each line there is one paragraph. In the link, put `~` between them.

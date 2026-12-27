@@ -28,10 +28,10 @@ For any other AI, give the user the message above with your `show.txt` at its en
 
 New kinds of lines:
 
-| Line | Chinese | English |
-|---|---|---|
-| A coworker talks | `Codex：我这边是真快。` | `Codex: Mine was actually done.` |
-| The boss talked to a coworker | `老板对 Codex：先写死` | `Boss to Codex: hardcode it` |
-| Speeches of a coworker | `得奖感言（Codex）：` `落选感言（Codex）：` | `Win speech (Codex):` `Lose speech (Codex):` |
+| Line | Chinese | English | Japanese |
+|---|---|---|---|
+| A coworker talks | `Codex：我这边是真快。` | `Codex: Mine was actually done.` | `Codex：こちらは本当に終わっています。` |
+| The boss talked to a coworker | `老板对 Codex：先写死` | `Boss to Codex: hardcode it` | `ボスから Codex へ：とりあえず直書きで` |
+| Speeches of a coworker | `得奖感言（Codex）：` `落选感言（Codex）：` | `Win speech (Codex):` `Lose speech (Codex):` | `受賞スピーチ（Codex）：` `落選スピーチ（Codex）：` |
 
 Then run `node scripts/show.mjs show.txt` again. The same link gets the new version.

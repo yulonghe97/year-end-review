@@ -1,6 +1,10 @@
 {
- "base": "https://year-end-review-meeting-ippjna.artifactcafe.dev/v28/",
+ "base": "https://year-end-review-meeting-ippjna.artifactcafe.dev/v30/",
  "files": [
+  {
+   "path": "fonts/pixel-ja.woff2",
+   "sha256": "bf92fb0cd8366bb474e49eba01eda239d72bc65e7a92e7c5c89075c2f17d8e0c"
+  },
   {
    "path": "fonts/pixel-latin.woff2",
    "sha256": "7c485a6a25df79b03c4b94eebd7ddb485813a58351228d3fbb85581625c4d8c0"
@@ -35,127 +39,175 @@
   },
   {
    "path": "og/ai.en.jpg",
-   "sha256": "dae90ddbbd6a0d33d7e78ce9e5a843cadb57c6b9f09664912916fce930ee8d99"
+   "sha256": "369a2c9ffe4ba30ce44ca3fdfbfc26034ee67f8a462306eb1703135c9e8dd004"
+  },
+  {
+   "path": "og/ai.ja.jpg",
+   "sha256": "6970e1b2ffaa7e6fd379f611869cb0226ac29b0e56bff1f4e5d9e107d2b32837"
   },
   {
    "path": "og/ai.zh.jpg",
-   "sha256": "6995dc4e738e966d020671028a24be9305bc24c1154a24bed2de4d1df0fe3220"
+   "sha256": "6a5ca6442df44777a64849928b8fbf7a8137e82a3cab999f20fb33c2b45a423c"
   },
   {
    "path": "og/chatgpt.en.jpg",
-   "sha256": "32b9109ffc1f51686a8bc6dd318ac4fe16824bd641127ee64b05bdeabe2ae530"
+   "sha256": "9746a168549a4e90b6b3d71b9408d54cf3ed0ccf1725cbe3b4ee66d4342ec3e0"
+  },
+  {
+   "path": "og/chatgpt.ja.jpg",
+   "sha256": "651f6ceb50112cc104871e5205138bdaa2dcd0b85b4b3805831475398d341045"
   },
   {
    "path": "og/chatgpt.zh.jpg",
-   "sha256": "0f78335cf45fce764a88766e64db8475a1852b9e04970d5bbc4a2c2623a00d14"
+   "sha256": "a256547add6bdd11c09a3333a25306613daa3d76a10c4de020bbe44395c50ae1"
   },
   {
    "path": "og/claude.en.jpg",
-   "sha256": "f7269767e772ee7d2f172f9f60654a71ab489fe1dd24e1a0fc3d0ac814892e28"
+   "sha256": "281d5c025e76d6633febdd2c99b1e7975c1cf384525af8b16be7a6b5f08cbe70"
+  },
+  {
+   "path": "og/claude.ja.jpg",
+   "sha256": "aaa9b7b017dcd4cee454d4df63cd31fe9885f7effe0a039c02008e3f86dae326"
   },
   {
    "path": "og/claude.zh.jpg",
-   "sha256": "b8e9ac7a620f1d59d5cd0169fd6f7d59b7adf65ce5cefb28c374df5db1d63c78"
+   "sha256": "6fcb30165e66ce45a499205d47a342bf15448b30acf21788af2d7d08f8efe7e3"
   },
   {
    "path": "og/codex.en.jpg",
-   "sha256": "e083a9267873fc90b379208af31f7d2709e770e9b5ba0c6e592dd85c5d5f026c"
+   "sha256": "40be28da491a9a0ad544539ff015094fe6f83dbd6ad049b2d741fb999a7edd0a"
+  },
+  {
+   "path": "og/codex.ja.jpg",
+   "sha256": "d68332e0deea32867807d1519efeb33c7626b27731a834a8c34c4807d6b52054"
   },
   {
    "path": "og/codex.zh.jpg",
-   "sha256": "37293b2dd781abb8835a8df2cff603dca4ed0245523d66b386d1eb402fb0ca42"
+   "sha256": "7e034261bfb1287d8e87fde23db2df9ae05e7d1ca844c801897bbb6e8ba54cc2"
   },
   {
    "path": "og/copilot.en.jpg",
-   "sha256": "328ceef10589955928578e430c9844fe612c2707c5898bee92877dd0d15dfeb4"
+   "sha256": "d3ecea09bf280a5b0c8c509f8c99f724491eb3beb6acb19ecf3cda105a33e8ba"
+  },
+  {
+   "path": "og/copilot.ja.jpg",
+   "sha256": "e8948460c82abce84f4cdda40808a660c5c03fbf25b13fe41dbbabe29c528cf7"
   },
   {
    "path": "og/copilot.zh.jpg",
-   "sha256": "5d7728ed082458c496fe9b0c21cf89d502e124b3001224979e9fb454c3f9eda7"
+   "sha256": "f000b08191750eafcb1756be2cf080fc3ea6149eaffe3a8e655619f4242a6eac"
   },
   {
    "path": "og/deepseek.en.jpg",
-   "sha256": "58b70d26bafac80bef79e283f311fa8aa513ba2d5754eabb083c5c6e5afe1dc6"
+   "sha256": "1a8c9c21dd2a4e75bb302587a7c2ceb7239018be011d490ba0a641962f3bdf90"
+  },
+  {
+   "path": "og/deepseek.ja.jpg",
+   "sha256": "95113fc8bb3415969914ff82e2193b938f25430ddb0403054f1c696a7ef10e36"
   },
   {
    "path": "og/deepseek.zh.jpg",
-   "sha256": "66085cffa3dc1e9d9f42cd057c2733ffe4974f9ce39b18c5ade588e5e798f067"
+   "sha256": "72bcd0056b503a27a95ca6ceed3c3f94f6b365d1e5b94f4bcec9562852664471"
   },
   {
    "path": "og/doubao.en.jpg",
-   "sha256": "3457cb60e255f5b1904c5bd7efd8a084cbe80763ee3e607972287577c9fc2080"
+   "sha256": "c488ae34a3a0aa0ae2dd808690a35a8c72bfc2f134f3e11f561e739f5c818e6f"
+  },
+  {
+   "path": "og/doubao.ja.jpg",
+   "sha256": "e3a9fefa9b92ff77e1ac7b8599d30f06cc367bd364c75057104064a9eb742a11"
   },
   {
    "path": "og/doubao.zh.jpg",
-   "sha256": "f67b8d16a13cab154b63ddbbc97634c4295c389e2b4f8d890315ed17029ea8e4"
+   "sha256": "fdf60a50c23536d7b981209c7bcb9da36438b5509df15397a38c46717a392b4f"
   },
   {
    "path": "og/gemini.en.jpg",
-   "sha256": "73fdb75a2b677f49006dc842b5e4dcc9fda978c77a1bbc7a40076d5a838244af"
+   "sha256": "40945fe5bb6c0f134deed4d61ef9afaa7127062c21ab783513c03f10aaa5c3f1"
+  },
+  {
+   "path": "og/gemini.ja.jpg",
+   "sha256": "a4907b4d6a4278148e08f2798e33c16383f7afd8ddc318b2d814dd412a2c73da"
   },
   {
    "path": "og/gemini.zh.jpg",
-   "sha256": "3b606326144607734eff7366fbbf5dc1f95c0df38ed92a8fa50e656ff208c0d9"
+   "sha256": "8ef75267d9aea216bf742c0d9938e0bbc4c356cacdd21eaae469425eff04e8af"
   },
   {
    "path": "og/grok.en.jpg",
-   "sha256": "7f3e1047c7e4cf4f0d9d083fdcac94f8109be9c6e699e1a608c1a803c7d7d58b"
+   "sha256": "cb0ef94e9269964a33fa0e334a48ea7c8bfd214bf68590d7aa379a3980449eb0"
+  },
+  {
+   "path": "og/grok.ja.jpg",
+   "sha256": "82d58c7206da98d13f1ff45539e638628993a604b6c798528acf42d10c2a125c"
   },
   {
    "path": "og/grok.zh.jpg",
-   "sha256": "19a81b5be3efd7c51ee6bfee9dac2b1ec7fb35f45a238df507234934eb6e4ab5"
+   "sha256": "32b7a77b06f171f07df2293f7ee9dccb1c35218a32147d45a19c1afd2da0d50f"
   },
   {
    "path": "og/kimi.en.jpg",
-   "sha256": "8e511e5a68aec84bb1cfd57e1179edd9d57aab5f093b573ad139673f62efaf43"
+   "sha256": "7eee87d7c8006d54056e33de5c0de22239832934c98ad902abefce292b50fa17"
+  },
+  {
+   "path": "og/kimi.ja.jpg",
+   "sha256": "499816a722a14e4467f388fde4a7af60b5a63cc1624c1d205d399db1d99b94ec"
   },
   {
    "path": "og/kimi.zh.jpg",
-   "sha256": "bac4d261449c111a1da82501d11244a5af3733a0a3e6f5becff3b9c7ddd9cd78"
+   "sha256": "a4ed5a631ac3c071ec1c86a20871d7fbc3a35fec843cb769f606f552418c3aa5"
   },
   {
    "path": "og/perplexity.en.jpg",
-   "sha256": "9ff8eccac86fafd6956287bea87792a06e80b0e5216006d1998ca77e78ac9702"
+   "sha256": "47a055d53bfda81ed0576836fe60ffe888ffe56b1c01f3273313c86ff631fa7a"
+  },
+  {
+   "path": "og/perplexity.ja.jpg",
+   "sha256": "21ca5c59da5117829836e65b6988dae42c34b5947c0e73b2a79dde8eb59f6b11"
   },
   {
    "path": "og/perplexity.zh.jpg",
-   "sha256": "684054a0d9c94f16c8baabf94649384707975d23729841facec0c5b3f212db5e"
+   "sha256": "6338153c9fbd16e9d9899e562e2ec020a9dfbc0c3c8f5b1d8f4ed876668229b7"
   },
   {
    "path": "og/qwen.en.jpg",
-   "sha256": "9b07641259772905bae444e88743389a15cb49c24a7261b26533d9be8206edfc"
+   "sha256": "5473e532776613a59741a41826001aa09bd2ae0807ea62ee51dc5e19f9dfcae9"
+  },
+  {
+   "path": "og/qwen.ja.jpg",
+   "sha256": "5d3217a5e8ea9aa82d2834b633aabd726a3f66f50108b32aaa66120c910ad36f"
   },
   {
    "path": "og/qwen.zh.jpg",
-   "sha256": "17ae9aa3b372fff0dd1cbbe0fc1559e303b51e1f976733d06bcf510082c21d3f"
+   "sha256": "ea2044fa216288e8c9f9e80b12feba4e98d4be1d613bc86d2a37b056aa315bd5"
   },
   {
    "path": "og/site.jpg",
-   "sha256": "25106d3b1a13cdb149e2ecb92693528470c315840e56ab12febb26ca6aaec1b1"
+   "sha256": "d09dce350ec35dfc940659b2976ed413516b35d51008c31cb382ccb78d775c84"
   },
   {
-   "path": "player/Stage-JEQJP4EN.js",
-   "sha256": "5b6a980ba9744ca5c1a72a48a0baecda1dd6c3598b51c3df8946027ec6f3e5a6"
+   "path": "player/Stage-DBK7KOE3.js",
+   "sha256": "deb2dc81990e07f18529c57f491748295b5cd6010273a1b9c9e2fb97e5e73d6c"
   },
   {
    "path": "player/app.css",
-   "sha256": "d0e7258d64ecb471c77ba59a3b952666f5e6c4a66dcdf160ff1a89a776b6194d"
+   "sha256": "31c5fce21253d2c936eddcf835b8ede0123841821b4c78b8122b1ee89562388b"
   },
   {
    "path": "player/app.js",
-   "sha256": "2e87f0331a94d291b24a10ce8aefa4935e387123af5de0e908c7b555e13d140d"
+   "sha256": "d3e1ea0bb87d991c4171b014d611e0106e0fad7bf73f3761725e346db84d1e2a"
   },
   {
-   "path": "player/card-H7RXXY4H.js",
-   "sha256": "0b8e73934d0cb8eae656501bebe19e4bd158b4e1aae92b00f1c04f5baf561f54"
+   "path": "player/card-B65VZQ72.js",
+   "sha256": "6d9742e792566f0def531f19b089897dfbaf5f2a9b04542c78435e1601cc24f8"
   },
   {
-   "path": "player/chunk-KTOVDVUN.js",
+   "path": "player/chunk-CJQMPKII.js",
    "sha256": "47f9840432f589708f2b95df51934b8fce4921f8ec17a78bf541d33a9fb86977"
   },
   {
-   "path": "player/chunk-VTCTUDRQ.js",
-   "sha256": "57cfb24ba1a05b53853aad0950c8403dd851e8d78592faafb19183d81c4f8fc1"
+   "path": "player/chunk-KLIR7GTI.js",
+   "sha256": "6c8e992d187a6efa932d4356ddea41d4b628b3ea211010f98397f7742ec0dd80"
   }
  ]
 }

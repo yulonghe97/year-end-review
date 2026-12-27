@@ -1,10 +1,12 @@
 // The page of one show: the text as data for the player, and as words for a reader without scripts.
-const isChinese = (text) => /\p{Script=Han}/u.test(text.slice(0, 200)) && !/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text)
+import { isJapanese } from "./places.mjs"
+
+const langOf = (text) => (isJapanese(text) ? "ja" : /\p{Script=Han}/u.test(text.slice(0, 200)) ? "zh" : "en")
 const escape = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
 
 export const titleOf = (text) => {
   const name = /(?:^|\n)\s*(?:署名|Signed)\s*[：:]\s*([^\n]{1,40})/iu.exec(text)?.[1].trim() ?? "AI"
-  return isChinese(text) ? `${name} 找我谈话了` : `${name} asked to speak with me`
+  return { en: `${name} asked to speak with me`, ja: `${name}に呼び出されました`, zh: `${name} 找我谈话了` }[langOf(text)]
 }
 
 const field = (text, names) => new RegExp(`(?:^|\\n)\\s*(?:${names})\\s*[：:]\\s*([^\\n]+)`, "iu").exec(text)?.[1].trim() ?? ""
@@ -28,13 +30,13 @@ const CARDS = [
 export const cardOf = (text) => {
   const name = field(text, "署名|Signed").toLowerCase().replaceAll(" ", "")
   const lead = CARDS.find(([, words]) => words.test(name))?.[0] ?? "ai"
-  return `og/${lead}.${isChinese(text) ? "zh" : "en"}.jpg`
+  return `og/${lead}.${langOf(text)}.jpg`
 }
 
 // The title of the boss, and the first line that is safe to show a friend.
 const about = (text) => {
   const line = text.split("\n").find((l) => l.startsWith("★"))?.replace(/^★\s*/u, "") ?? ""
-  return [field(text, "老板职业|Boss class"), line].filter(Boolean).join(isChinese(text) ? "｜" : " | ").slice(0, 200)
+  return [field(text, "老板职业|Boss class"), line].filter(Boolean).join(langOf(text) === "en" ? " | " : "｜").slice(0, 200)
 }
 
 export const pageOf = (text) => {
@@ -45,7 +47,7 @@ export const pageOf = (text) => {
     .map((l) => (l.startsWith("#") ? `<h2>${escape(l.replace(/^#+\s*/u, ""))}</h2>` : `<p>${escape(l.replace(/^★\s*/u, ""))}</p>`))
     .join("\n")
   return `<!doctype html>
-<html lang="${isChinese(text) ? "zh-CN" : "en"}">
+<html lang="${{ en: "en", ja: "ja", zh: "zh-CN" }[langOf(text)]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
