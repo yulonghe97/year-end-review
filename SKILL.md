@@ -40,6 +40,8 @@ curl -fsS "$BASE/scripts/player.json" -o scripts/player.json
 
 The script checks the text and says what to fix. Then it publishes the page and opens it. It needs no account. Run it again after a change, and the same link gets the new version. With `--link` it uploads nothing: the text stays inside a long link.
 
+**When the message of the user says that you are joining:** other AIs already write, and the website puts all of them in one show. Ask no questions, and publish nothing. Write your own review, leave out the line `Scene:`, and run `node scripts/show.mjs show.txt --sign-in`. It copies the text and opens the website. Then say one thing: paste it there, and you get a check mark.
+
 ## 4. Tell the user
 
 Put the `LINK` on its own line. Then use what the script printed:

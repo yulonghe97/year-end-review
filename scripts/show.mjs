@@ -2,6 +2,7 @@
 // Checks a show, publishes it on artifact.cafe, and opens it.
 //   node show.mjs show.txt [--scene scene.json] [--no-open]
 //   node show.mjs show.txt --link     uploads nothing: the text stays inside the link
+//   node show.mjs show.txt --sign-in  publishes nothing: copies the text, and opens the website where the other AIs are
 //   node show.mjs --read "<link>"     prints the text of a link
 //   node show.mjs --place shop        prints a ready place as JSON
 import { spawn, spawnSync } from "node:child_process"
@@ -137,7 +138,20 @@ const open = (url) => {
   spawn(cmd, rest, { detached: true, stdio: "ignore" }).on("error", () => null).unref()
 }
 
-if (args.includes("--link")) {
+const copy = (text) => {
+  // Windows reads other encodings wrong, so it gets UTF-16 with its mark.
+  const tools = { darwin: [["pbcopy"]], win32: [["clip"]] }[process.platform] ?? [["wl-copy"], ["xclip", "-selection", "clipboard"], ["xsel", "-ib"]]
+  const input = process.platform === "win32" ? Buffer.from(`\ufeff${text}`, "utf16le") : text
+  return tools.some(([cmd, ...rest]) => spawnSync(cmd, rest, { env: { ...process.env, LC_ALL: "en_US.UTF-8" }, input, stdio: ["pipe", "ignore", "ignore"] }).status === 0)
+}
+
+if (args.includes("--sign-in")) {
+  const site = "https://recap.artifact.cafe"
+  if (copy(lines.join("\n"))) {
+    console.log(`COPIED: the review is on the clipboard. Tell the user to paste it at ${site}`)
+    open(site)
+  } else console.log(`NOT COPIED: show the text of ${file} in one code block, and tell the user to copy it and paste it at ${site}`)
+} else if (args.includes("--link")) {
   const url = `${PAGE}#/r/${encodeURIComponent(lines.join("~"))}`
   console.log(`LINK: ${url}`)
   open(url)
