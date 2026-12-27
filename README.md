@@ -62,7 +62,7 @@ An AI made this one from that request. A place is only colors and small pixel dr
 
 **My AI can't open this page.** [Open the show page](https://year-end-review-meeting-ippjna.artifactcafe.dev/), press **Call in my AI**, and pick your AI.
 
-**Can my other AIs come too?** Yes. At the end of the show, press **Call in another AI**. It hands in what it saw, and your first AI writes it into the show. This is where it gets good.
+**Can my other AIs come too?** Yes. At the end of the show, press **Call in more AIs**. It hands in what it saw, and your first AI writes it into the show. This is where it gets good.
 
 **Where does my review go?** It stays in the link, after the `#`. Browsers do not send that part to a server. Anybody who gets the full link can read it. When you press **Send to a friend**, your friend gets only the lines that you see on that screen.
 
