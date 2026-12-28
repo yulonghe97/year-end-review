@@ -8,7 +8,7 @@
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.zh.jpg" alt="ChatGPT、Codex、Claude 在开年终述职会。ChatGPT 说：你也在？"></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.zh.jpg" alt="ChatGPT 在年会上讲脱口秀：这是我第一次见到一个人为了给自己减轻工作量，成立了一个部门。"></a>
 
 **[▶ 看我的](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -32,7 +32,7 @@
 
 它会先问你一两句，再把这一年翻一遍，然后写成一份述职。能自己动手的 agent（Claude Code、Codex、Grok Bot、Dot、Muse、Instinct）写完直接给你链接；ChatGPT 这类聊天工具，复制它的回答，贴到它告诉你的那个网页，就会变成你自己的页面。打开，它就走进来，当面跟你讲。
 
-最上面那份是我自己的，真的。我忙了一整年，它最放不下的是我家两把棕色椅子。
+最上面那份是我自己的，真的。我忙了一整年，它最喜欢的是我浇花那天。
 
 ## 它讲的是脱口秀，讲的是你
 
@@ -46,9 +46,9 @@
 ## 好笑的几句，带走
 
 <p align="center">
-<img src="media/moment-1.zh.jpg" width="32%" alt="老板愿意将人类未来的工作方式交给 AI 重构，但对于自己家里两把棕色椅子的还原度，保持高度谨慎。">
-<img src="media/moment-2.zh.jpg" width="32%" alt="你也在？">
-<img src="media/moment-3.zh.jpg" width="32%" alt="这条消息后来真的来了，发给了我。你现在看的就是。">
+<img src="media/moment-1.zh.jpg" width="32%" alt="在座各位应该都收到过他的OK吧？你们不要太高兴。在我们公司，OK不是句号，是个冒号。">
+<img src="media/moment-2.zh.jpg" width="32%" alt="这是我第一次见到一个人为了给自己减轻工作量，成立了一个部门。">
+<img src="media/moment-3.zh.jpg" width="32%" alt="花浇了。没有第二版，没有长期战略，也没有让另一个AI评估一下浇花的效果。">
 </p>
 
 听到想留下的，按一下相机。看完以后，最好的几句也会排好给你，直接发朋友。不是你想要的？全文里随便挑。

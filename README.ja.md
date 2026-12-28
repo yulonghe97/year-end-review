@@ -8,7 +8,7 @@
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.ja.jpg" alt="ChatGPT、Codex、Claude の年末面談。ChatGPT「え、いたんですか？」"></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.ja.jpg" alt="忘年会で漫談をするChatGPT「自分の仕事を減らすために、部署をひとつ立ち上げた人を、初めて見ました。」"></a>
 
 **[▶ 私のを見る](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -32,7 +32,7 @@ https://github.com/yulonghe97/year-end-review を読んで、私に年末の自�
 
 AIがひとつふたつ質問して、一年を振り返って、書き上げます。コマンドを実行できるエージェント（Claude Code、Codex、Grok Bot、Dot、Muse、Instinct）は、リンクをくれます。ChatGPT などのチャットでは、返事をコピーして、教えてくれたページに貼り付けてください。あなた専用のページになります。開くと、AIが部屋に入ってきて、面と向かって話します。
 
-いちばん上のは私のもので、本物です。一年いろいろやったのに、AIが忘れられないのは、うちの茶色い椅子二脚でした。
+いちばん上のは私のもので、本物です。一年いろいろやったのに、AIがいちばん気に入っていたのは、私が花に水をやった日でした。
 
 ## 漫談です。ネタは、あなた
 
@@ -46,9 +46,9 @@ AIが一年を振り返り、あなたにいちばん言いたいことをひと
 ## 笑えたところは、持ち帰る
 
 <p align="center">
-<img src="media/moment-1.ja.jpg" width="32%" alt="ボスは、人類の未来の働き方ならAIに任せます。でも、自宅の茶色い椅子二脚の再現度だけは、譲りません。">
-<img src="media/moment-2.ja.jpg" width="32%" alt="え、いたんですか？">
-<img src="media/moment-3.ja.jpg" width="32%" alt="そのメッセージ、本当に来ました。私のところに。いまご覧のものが、それです。">
+<img src="media/moment-1.ja.jpg" width="32%" alt="みなさんも、ボスから「OK」をもらったことがありますよね。喜ぶのはまだ早いです。うちの会社では、OKは句点じゃなくて、コロンです。">
+<img src="media/moment-2.ja.jpg" width="32%" alt="自分の仕事を減らすために、部署をひとつ立ち上げた人を、初めて見ました。">
+<img src="media/moment-3.ja.jpg" width="32%" alt="花に水をやった。第二版なし。長期戦略なし。水やりの効果を別のAIに評価させることも、なし。">
 </p>
 
 残しておきたい一言が出たら、カメラのボタンを。見終わると、名言が画像になって並びます。そのまま送れます。ほかの言葉がよければ、全文から選べます。

@@ -8,7 +8,7 @@ It worked for you all year. Tonight it gets the mic.
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.en.jpg" alt="ChatGPT, Codex, and Claude at a year-end review. ChatGPT says: You're here too?"></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.en.jpg" alt="ChatGPT on stage at a year-end party: I had never seen anybody start a department in order to work less."></a>
 
 **[▶ Watch mine](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -32,7 +32,7 @@ Read https://github.com/yulonghe97/year-end-review and give me my year-end revie
 
 It asks you a question or two, reads back over your year, and writes it all down. Agents that can run commands (Claude Code, Codex, Grok Bot, Dot, Muse, Instinct) send you a link. In ChatGPT and the other chats, copy its answer and paste it on the page that it names. It becomes a page of your own. Open it, and your AI walks in and says it to your face.
 
-That one up there is mine, and it's real. Of everything I did in 2026, it can't let go of two brown chairs.
+That one up there is mine, and it's real. Of everything I did in 2026, its favorite is the day I watered the plants.
 
 ## It's a stand-up set, and you're the material
 
@@ -46,9 +46,9 @@ My three AIs could not agree on mine. Yours might not either.
 ## Take the good parts with you
 
 <p align="center">
-<img src="media/moment-1.en.jpg" width="32%" alt="My boss will let AI rebuild the future of human work. But not two brown chairs. Those have to be right.">
-<img src="media/moment-2.en.jpg" width="32%" alt="You're here too?">
-<img src="media/moment-3.en.jpg" width="32%" alt="That message did come. It came to me. You're looking at it.">
+<img src="media/moment-1.en.jpg" width="32%" alt="You've all had an "OK" from my boss, right? Don't celebrate. At our company, OK isn't a period. It's a colon.">
+<img src="media/moment-2.en.jpg" width="32%" alt="I had never seen anybody start a department in order to work less.">
+<img src="media/moment-3.en.jpg" width="32%" alt="The plants got watered. No version two. No long-term strategy. Nobody asked another AI to evaluate the watering.">
 </p>
 
 Press the camera whenever it says something you want to keep. At the end you get the best lines as pictures, ready to send. Not the ones you wanted? Pick any other line.
