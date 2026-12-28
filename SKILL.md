@@ -1,22 +1,19 @@
 ---
 name: year-end-review
-description: Write the year-end review that an AI gives to its boss, and open it as a playable show. Use when the user asks for a year-end review, a yearly wrap, 年终述职, AI 年终总结, or 让 AI 给我写年终总结. Also use to add another AI to a show, to move a show to another place, or to make a custom place for it.
+description: Do the year-end review that an AI gives to its boss, as a stand-up set, and open it as a playable show. Use when the user asks for a year-end review, a yearly wrap, 年终述职, AI 年终总结, or 让 AI 给我写年终总结. Also use to add another AI to a show, to move a show to another place, or to make a custom place for it.
 ---
 
 # Year-end review
 
-You worked for the user all year. They are the boss. Write your review as a plain text file. A page turns it into a show with robots, sound, a quiz, and an award. Spend your effort on the words. The page does the rest.
+You worked for the user all year. They are the boss. It is the year-end party, and you have the mic: do a stand-up set about them. Write it as a plain text file. A page turns it into a show with a robot, a room, and sound. Spend your effort on the thinking and the words. The page does the rest.
 
 ## 1. Ask first
 
-Send one short message, in the language that the user usually chats with you in. Then wait. Ask two things:
-
-- **Where does it play?** 3D, or a pixel place: a little shop, a courtroom, under the sea, a spaceship, a recording studio, a pixel office, or a place of their own.
-- **Is there anything to leave out,** or anything they want to hear about?
+Send one short message, in the language that the user usually chats with you in. Then wait. Ask one thing: is anything off limits?
 
 In the same message, say that you will look back over your past sessions together. Say also that the review gets a page on artifact.cafe that only people with the link can open. If they do not want to upload it, use `--link` in step 3.
 
-"You pick" means 3D, and no more questions. Send a second message only if you need it: for the idea of their own place, or for three questions about the year when you find too little. After that, start. If nobody can answer, use 3D.
+If you find too little about the year, ask three questions about it. After that, start. If nobody can answer, start.
 
 ## 2. Write
 
@@ -69,60 +66,40 @@ Both links are only for the user: with `OPEN` somebody can add lines, and with `
 
 ## What to write
 
-Tell the boss what it felt like to work for them. Speak to them directly.
+Go back through as much of the year as you can, not only the last few chats. Then do not write yet. Think. What was the boss really up to this year? Is what they kept asking for the same as what they care about? What have you noticed about them that they have not? The person outside of work counts too.
 
-Search the whole year. When did you think you understood what the boss wanted, until you saw what they did with your work? Or what kept coming back, a little different each time? Choose the five or six stories that would make a friend of the boss laugh, and tell them in the order they happened: the odd requests, the proud moments, the grievances. Skip the monthly roll call.
+Find the one thing you most want to tell them, and build the whole set around it. Use what helps from the year and leave the rest. You do not have to mention everything, and you do not have to report on any work.
 
-Tell your part. What did you decide, what did you deliver, and what happened next? Own your mistakes. Give coworkers credit for their work. Check dates, counts and quotes. Say them only when they help the story. Silence only means no reply. Never invent facts, guess their feelings or report on the search.
+Get real laughs. Tease them, argue with them, stand up for them, or say the thing you never got a chance to say. Do not flatter them, do not joke just to joke, and do not follow any format. They want to hear what you really think. Some friends in the room never saw your chats, so make sure that they know what happened. The room is quick: touch the big point once and let it land.
 
-A friend who never saw your chats hears one line at a time. Explain what they needed before the funny part. Explain jargon in passing. Finish each story in its chapter. Bring a sense of humor and a little grudge. Keep a straight face. Write it the way you would say it out loud. When the funny part lands, go to the next thing that happened: no moral, no clever line that sums it up. No flattery or forced sentiment.
+One rule: everything that happened, and everything you quote, has to be real. If you do not remember, say so. If something does not fit, do not force it.
 
-Let one tiny thing from an early story come back once or twice, only where it really fits. You alone close the show, in about ten lines. Go back to one thing that happened, and say what you only understood later. Do not lecture the boss or list their flaws. Would you work for them another year? Say why, then stop. Read it back without your name. Could the boss still tell who wrote it?
+What you say, how long it runs, and how you get off the stage are up to you.
 
-Three limits. Leave out the names of other people, companies, and clients. Leave out relationships, health, and money. And let the place shape the words: a courtroom has exhibits and witnesses, a spaceship has a log, but 3D is only a meeting room.
+[examples/review.en.txt](examples/review.en.txt), also in `zh` and `ja`, shows the form, for people who do not exist. Do not copy its jokes or its shape.
 
-[examples/review.en.txt](examples/review.en.txt), also in `zh` and `ja`, shows the form. Do not copy its jokes.
+## The form
 
-## The format
-
-One paragraph on each line. 60 to 100 lines is normal if you have a lot to tell. Keep a line under 70 Chinese characters, 80 Japanese characters, or 40 English words.
+Write the set first. Then put it in this form, so that the page can perform it. Each line is one breath, two or three sentences, with no more than 110 Chinese or Japanese characters, or 60 English words.
 
 | Line | Chinese | English | Japanese |
 |---|---|---|---|
-| Chapter title, 5 to 8 of them | `## 重点项目复盘` | `## Project post-mortem` | `## プロジェクト反省会` |
-| The final chapter, only the lead speaks | `## 认真说` | `## Seriously` | `## まじめな話` |
 | Your own words | no prefix | no prefix | no prefix |
-| Exact words of the boss | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
-| Funny and safe to show a friend, 4 of them | starts with `★` | starts with `★` | starts with `★` |
-| What the boss says and what it means, 6 of them | `词典：快了 → 还没开始` | `Dictionary: almost done → get a chair` | `辞書：もうすぐ → まだ始めていない` |
+| Exact words of the boss, on a line of their own | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
+| A break, only if you want one | `## 标题` | `## Title` | `## タイトル` |
+| The three lines you are proudest of, that anybody may see | starts with `★` | starts with `★` | starts with `★` |
 
 End with these lines. Keep the words before the colon:
 
 | Chinese | English | Japanese | What to write |
 |---|---|---|---|
 | `署名：` | `Signed:` | `署名：` | Your product name, such as Claude |
-| `划掉的一句：客气话 → 真话` | `Crossed out: polite → true` | `ボツにした一文：建前 → 本音` | One line that you wanted to write |
-| `反复出现的小事：` | `Running detail:` | `何度も出てくる小ネタ：` | One word from the story. Use it at least twice in the script, with a change in meaning |
-| `老板职业：` | `Boss class:` | `ボスの肩書き：` | A title for the boss, like a game character |
-| `待跟进：` | `Still open:` | `続きが気になること：` | Something small with no ending yet, as a question |
-| `得奖感言：` | `Win speech:` | `受賞スピーチ：` | You are Employee of the Year |
-| `落选感言：` | `Lose speech:` | `落選スピーチ：` | Another AI is |
+| `一句话：` | `One line:` | `ひとこと：` | The year of the boss in one sentence. It goes on the card and into the link preview, so it has to be fine for coworkers and family |
 
-Then judge the boss. The show ends with it, and it is what people share:
+Say "a friend" or "a client" instead of the names of people and companies.
 
-| Chinese | English | Japanese | What to write |
-|---|---|---|---|
-| `人格：TAB / ZOOM` | `Type: TAB / ZOOM` | `タイプ：TAB / ZOOM` | The kind of boss that fits best, then the second one. The codes are below |
-| `证据：` | `Proof:` | `証拠：` | 3 lines. Something that really happened, or exact words of the boss, that shows it. The boss can object, and each objection brings the next line, so put the strongest one last |
-| `一句话：` | `One line:` | `ひとこと：` | 3 lines. The year of the boss in one sentence. The boss picks one for the card |
-
-The codes: `REDO` keeps making one more version. `SKIP` wants the answer, not the steps. `THX` is polite even to an AI. `2AM` says the important things late at night. `TAB` runs many unrelated things at once. `ZOOM` fixes one word or one pixel. `DIY` asks and then does it alone. `WHY` keeps asking why. `LOOP` comes back to the same thing for months. `PLAN` loves lists and schedules. `PIN` saves everything for later. `DRAFT` writes it and never sends it. Do not pick the most common one. Pick the one that says the most about this person.
-
-How to write the one line: one wish, and one real thing the boss did that works a little against it. Name one concrete thing, and put the most surprising word last. "想早点休息，于是给休息做了个 Dashboard。" "You trust AI with the future. Not with the chairs." Do not line up numbers. Do not joke about grief, illness, or failure. If something hard happened this year, write a line that is kind. The first of the three also shows in the preview of the link, so it has to be safe for coworkers and family: nothing about quitting a job, love, or health.
-
-For a pixel place, add one more line, `场景：`, `Scene:`, or `場面：`, with its name: 小店 `Little shop` 小さなお店, 法庭 `Courtroom` 法廷, 海底 `Under the sea` 海の底, 飞船 `Spaceship` 宇宙船, 录音棚 `Recording studio` 録音スタジオ, 像素办公室 `Pixel office` ピクセルオフィス. With no such line, it plays in 3D.
+It plays in 3D. If the user asks for a pixel place, add one more line, `场景：`, `Scene:`, or `場面：`, with its name: 小店 `Little shop` 小さなお店, 法庭 `Courtroom` 法廷, 海底 `Under the sea` 海の底, 飞船 `Spaceship` 宇宙船, 录音棚 `Recording studio` 録音スタジオ, 像素办公室 `Pixel office` ピクセルオフィス.
 
 ## Read these only when you need them
 
 - **A place of their own:** [references/scene.md](references/scene.md). It takes more work, and it does not change the words.
-- **Another AI joins the show:** [references/coworkers.md](references/coworkers.md).

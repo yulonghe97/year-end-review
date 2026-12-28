@@ -10,7 +10,7 @@ import { existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, join, resolve } from "node:path"
 
-import { KINDS, SHELF, isJapanese, kindsIn, plainLabels, readMod, skinOf } from "./places.mjs"
+import { SHELF, isJapanese, plainLabels, readMod, skinOf } from "./places.mjs"
 
 const SITE = process.env.YEAR_END_SITE ?? "https://artifact.cafe"
 const PAGE = "https://recap.artifactcafe.dev/"
@@ -56,35 +56,16 @@ const has = (a, b) => lines.some((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*
 const value = (a, b) => lines.map((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*(.+)$`, "iu").exec(l)?.[1]).find(Boolean) ?? ""
 
 const problems = []
-const TAIL = [
-  ["署名", "Signed", "署名"],
-  ["反复出现的小事", "Running detail", "何度も出てくる小ネタ"],
-  ["老板职业", "Boss class", "ボスの肩書き"],
-  ["待跟进", "Still open", "続きが気になること"],
-  ["得奖感言", "Win speech", "受賞スピーチ"],
-  ["落选感言", "Lose speech", "落選スピーチ"],
-]
-for (const [a, b, c] of TAIL) if (!has(a, b)) problems.push(`The line "${ja ? `${c}：` : zh ? `${a}：` : `${b}:`}" is missing.`)
-const kinds = kindsIn(value("人格", "Type"))
-if (kinds.length < 2) problems.push(`The line "${ja ? "タイプ：" : zh ? "人格：" : "Type:"}" needs two of these: ${KINDS.map((k) => k.code).join(", ")}. Example: TAB / ZOOM`)
+if (!has("署名", "Signed")) problems.push(`The line "${ja || zh ? "署名：" : "Signed:"}" is missing.`)
 const several = (a, b) => lines.filter((l) => new RegExp(`^(?:${a}|${b})\\s*[：:]\\s*\\S`, "iu").test(l))
-if (several("证据", "Proof").length < 2) problems.push(`Write 3 lines that start with "${ja ? "証拠：" : zh ? "证据：" : "Proof:"}". The boss can object to the verdict, and each objection brings the next one.`)
 const mottos = several("一句话", "One line")
-if (mottos.length < 2) problems.push(`Write 3 lines that start with "${ja ? "ひとこと：" : zh ? "一句话：" : "One line:"}". The boss picks one for the card.`)
-for (const l of mottos) if (zh || ja ? l.length > 48 : l.split(/\s+/u).length > 24) problems.push(`Too long for the card: ${l}`)
+if (mottos.length === 0) problems.push(`Write one line that starts with "${ja ? "ひとこと：" : zh ? "一句话：" : "One line:"}". It goes on the card.`)
+for (const l of mottos) if (zh || ja ? l.length > 60 : l.split(/\s+/u).length > 30) problems.push(`Too long for the card: ${l}`)
 const chapters = lines.filter((l) => l.startsWith("#"))
-if (chapters.length < 3) problems.push(`There are ${chapters.length} chapters. Write at least 3. A title starts with "## ".`)
-if (!chapters.some((c) => /认真|serious|まじめ|真面目/iu.test(c))) problems.push(`The chapter "## ${ja ? "まじめな話" : zh ? "认真说" : "Seriously"}" is missing.`)
 if (lines.some((l) => l.includes("~"))) problems.push('Take out the character "~". The link uses it between the lines.')
 if (!lines.some((l) => /^(?:老板|Boss)(?:对|\s*to\b)?[^：:]{0,16}[：:]/iu.test(l))) problems.push("Quote the boss at least one time.")
-const words = lines.filter((l) => /^(?:词典|Dictionary)\s*[：:]/iu.test(l))
-if (words.length < 4) problems.push(`There are ${words.length} dictionary lines. Write at least 4, so the quiz works.`)
-if (words.some((l) => !/→|->|=>/u.test(l))) problems.push("Each dictionary line needs an arrow: said → meant.")
 const long = lines.filter((l) => !l.startsWith("#") && (zh || ja ? l.length > 110 : l.split(/\s+/u).length > 60))
 for (const l of long.slice(0, 5)) problems.push(`Too long for one screen, split it: ${l.slice(0, 40)}…`)
-const detail = value("反复出现的小事", "Running detail").replace(/[「」“”"。.]/gu, "").trim().toLowerCase()
-const times = detail ? lines.filter((l) => !/^(?:反复|Running)/iu.test(l)).join("\n").toLowerCase().split(detail).length - 1 : 0
-if (detail && times < 2) problems.push(`The running detail "${detail}" comes up ${times} times. Use the same word at least 3 times, or pick another one.`)
 
 const scene = after("--scene")
 if (scene) {
@@ -122,7 +103,7 @@ if (scene) {
 }
 if (problems.length > 0) fail(problems)
 
-console.log(`OK: ${lines.length} lines, ${chapters.length} chapters, "${detail}" comes up ${times} times.`)
+console.log(`OK: ${lines.length} lines, ${chapters.length} breaks.`)
 
 const open = (url) => {
   if (args.includes("--no-open")) return
