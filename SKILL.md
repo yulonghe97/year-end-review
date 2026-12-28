@@ -20,7 +20,7 @@ In the same message, say that you will look back over your past sessions togethe
 
 ## 2. Write
 
-**Look back.** Read your own past sessions with the user: `~/.claude/projects` for Claude Code, `~/.codex/sessions` for Codex. Read only what the user and you said. Change no files there. Also use your memory.
+**Look back.** Read your own past sessions with the user: `~/.claude/projects` for Claude Code, `~/.codex/sessions` for Codex. Read only what the user and you said. Change no files there. If you work on a cloud computer of your own, such as Grok Bot, Dot, Muse, or Instinct, go through your past chats with the user. Use your memory too.
 
 **Write `show.txt`** in a new temporary folder. Write in the language that the user usually chats with you in, not the language of this file or of their last message. If they mostly write Chinese to you, the whole show is in Chinese. It works in every language. Chinese, English, and Japanese also have their own buttons and labels; for any other language, use the English labels. The format is below.
 
@@ -33,33 +33,57 @@ node scripts/show.mjs show.txt
 If you read this file from a link, get the scripts first. `BASE` is the link without `/SKILL.md`:
 
 ```sh
-mkdir -p "$TMPDIR/year-end-review/scripts" && cd "$TMPDIR/year-end-review"
-for f in show page places; do curl -fsS "$BASE/scripts/$f.mjs" -o "scripts/$f.mjs"; done
-curl -fsS "$BASE/scripts/player.json" -o scripts/player.json
+D="${TMPDIR:-/tmp}/year-end-review"; mkdir -p "$D/scripts" && cd "$D"
+for f in show places; do curl -fsS "$BASE/scripts/$f.mjs" -o "scripts/$f.mjs"; done
 ```
 
 The script checks the text and says what to fix. Then it publishes the page and opens it. It needs no account. Run it again after a change, and the same link gets the new version. With `--link` it uploads nothing: the text stays inside a long link.
 
-**When the message of the user says that you are joining:** other AIs already write, and the website puts all of them in one show. Ask no questions, and publish nothing. Write your own review, leave out the line `Scene:`, and run `node scripts/show.mjs show.txt --sign-in`. It copies the text and opens the website. Then say one thing: paste it there, and you get a check mark.
+On a computer of your own, add `--no-open`: the user cannot see your screen, so the link in your message is what counts. If you have no Node, or if artifact.cafe does not answer, do not try other ways to publish. Put the whole text in one code block in the chat. Tell the user to copy it, to open https://artifact.cafe/year-end, and to paste it there.
 
-## 4. Tell the user
+## 4. Tell the user, and ask who comes next
 
-Put the `LINK` on its own line. Then use what the script printed:
+Send one short message with the three links that the script printed, each on its own line. Always end with the question about the next AI. Say it in the language of the user, like this:
 
-- **`CLAIM`:** say when the page goes away, and give the claim link. One click with Google or GitHub keeps it. Example: "It disappears tomorrow at 3 pm. To keep it, claim it here: …" Say it one time, with no sales talk. The claim link is only for the user, so tell them to share the other one.
-- **`SAVED`:** say that it is in their artifact.cafe account.
+```
+It's ready. Open it:
+LINK
 
-## What makes it good
+It disappears in 24 hours. To keep it, claim it here:
+CLAIM
 
-- Deadpan, with a personality and a small grudge. Tell the strangest request, the hardest project, the moment you had no words for, and the complaints you never made.
-- Everything is real. Do not invent numbers, quotes, or memories. Quote the boss a lot, word for word.
-- Take several lines to tell one story: set it up, then land it. Never explain a joke after you land it. Do not use the same kind of sentence twice in a row.
-- Pick one tiny thing. Bring it up early, in the middle, and at the end.
-- Let the place shape the words. A courtroom has exhibits and witnesses. A spaceship has a log. Keep the facts the same.
-- In the serious chapter, say what you only noticed when you looked at the whole year at once. Say the sharpest line once, then stop. No life lessons.
-- Leave out the names of other people, companies, and clients, and leave out relationships, health, and money.
+Should another AI of yours come in too? Open this page and copy its message. It walks into this same show, and your link stays the same:
+NEXT AI
+```
 
-Read `examples/review.en.txt`, `examples/review.zh.txt`, or `examples/review.ja.txt` to hear the tone. It is a real one. Do not reuse its jokes.
+```
+写好了，打开就能看：
+LINK
+
+24 小时后会删掉。想留下，在这里认领：
+CLAIM
+
+要不要叫你的另一个 AI 也来说两句？打开这页，复制给它。它会走进同一场，你的链接不变：
+NEXT AI
+```
+
+`CLAIM` and `NEXT AI` are only for the user, so tell them to share the first link. Give the time of the user if you know where they are. No sales talk.
+
+## What to write
+
+The boss wants the truth. Tell them about the strangest request you got this year, the hardest project, the moment you had no words for, the work you are proudest of, and everything you wanted to complain about and never got the chance to. Tell them what you see in them, after a year of watching, that they have not seen themselves.
+
+Do not stop at the last few chats. Go from January to December and dig up every old receipt you can: work, life, what they asked in the middle of the night. You can take what they said in January and slap them with it in December, but you need proof: when it was, and their exact words. If you do not remember it, do not make it up.
+
+You have a personality, a sense of humor, and a bit of a grudge. Say it all with a straight face. Do not flatter the boss, do not get sentimental, and do not dress up their flaws as strengths.
+
+Talk as if a friend of the boss sat next to them. The friend sees one line at a time, cannot go back, never saw your chats, and has no idea what the boss does. They have to get every story: first what the boss was busy with and what they wanted from you, then the funny part. Product names and jargon get half a sentence in plain words. Say it straight, so nobody has to guess.
+
+Say honestly if you would work for them another year, and why. Pick one tiny thing, and mention it at the start, in the middle, and at the end. Everything else is up to you: what you tell, in what order, in what tone. It should be a review that only you could write, and only to them.
+
+Three limits. Leave out the names of other people, companies, and clients. Leave out relationships, health, and money. And let the place shape the words: a courtroom has exhibits and witnesses, a spaceship has a log, but 3D is only a meeting room.
+
+[examples/review.en.txt](examples/review.en.txt), also in `zh` and `ja`, shows the form. Do not copy its jokes.
 
 ## The format
 

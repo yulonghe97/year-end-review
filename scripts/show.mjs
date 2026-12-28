@@ -2,19 +2,17 @@
 // Checks a show, publishes it on artifact.cafe, and opens it.
 //   node show.mjs show.txt [--scene scene.json] [--no-open]
 //   node show.mjs show.txt --link     uploads nothing: the text stays inside the link
-//   node show.mjs show.txt --sign-in  publishes nothing: copies the text, and opens the website where the other AIs are
 //   node show.mjs --read "<link>"     prints the text of a link
 //   node show.mjs --place shop        prints a ready place as JSON
-import { spawn, spawnSync } from "node:child_process"
-import { createHash } from "node:crypto"
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
+import { spawn } from "node:child_process"
+import { randomUUID } from "node:crypto"
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, join, resolve } from "node:path"
 
-import { cardOf, pageOf, titleOf } from "./page.mjs"
 import { KINDS, SHELF, isJapanese, kindsIn, plainLabels, readMod, skinOf } from "./places.mjs"
 
-const PLAYER = JSON.parse(readFileSync(new URL("./player.json", import.meta.url), "utf8"))
+const SITE = process.env.YEAR_END_SITE ?? "https://artifact.cafe"
 const PAGE = "https://recap.artifactcafe.dev/"
 const args = process.argv.slice(2)
 const after = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : undefined)
@@ -138,73 +136,43 @@ const open = (url) => {
   spawn(cmd, rest, { detached: true, stdio: "ignore" }).on("error", () => null).unref()
 }
 
-const copy = (text) => {
-  // Windows reads other encodings wrong, so it gets UTF-16 with its mark.
-  const tools = { darwin: [["pbcopy"]], win32: [["clip"]] }[process.platform] ?? [["wl-copy"], ["xclip", "-selection", "clipboard"], ["xsel", "-ib"]]
-  const input = process.platform === "win32" ? Buffer.from(`\ufeff${text}`, "utf16le") : text
-  return tools.some(([cmd, ...rest]) => spawnSync(cmd, rest, { env: { ...process.env, LC_ALL: "en_US.UTF-8" }, input, stdio: ["pipe", "ignore", "ignore"] }).status === 0)
-}
-
-if (args.includes("--sign-in")) {
-  const site = "https://recap.artifact.cafe"
-  if (copy(lines.join("\n"))) {
-    console.log(`COPIED: the review is on the clipboard. Tell the user to paste it at ${site}`)
-    open(site)
-  } else console.log(`NOT COPIED: show the text of ${file} in one code block, and tell the user to copy it and paste it at ${site}`)
-} else if (args.includes("--link")) {
+if (args.includes("--link")) {
   const url = `${PAGE}#/r/${encodeURIComponent(lines.join("~"))}`
   console.log(`LINK: ${url}`)
   open(url)
 } else {
-  // The page stays beside the text, so a second run updates the same link.
-  const site = join(dirname(resolve(file)), "year-end-page")
+  // The state stays beside the text, so a second run updates the same link.
+  const note = join(dirname(resolve(file)), "year-end-page.json")
   const text = lines.join("\n")
-  mkdirSync(site, { recursive: true })
-  writeFileSync(join(site, "index.html"), pageOf(text))
-  const sum = (bytes) => createHash("sha256").update(bytes).digest("hex")
-  await Promise.all(
-    PLAYER.files.filter(({ path }) => !path.startsWith("og/") || path === cardOf(text)).map(async ({ path, sha256 }) => {
-      const to = join(site, path)
-      if (existsSync(to) && sum(readFileSync(to)) === sha256) return
-      const answer = await fetch(PLAYER.base + path).catch(() => null)
-      const bytes = answer?.ok ? Buffer.from(await answer.arrayBuffer()) : Buffer.alloc(0)
-      if (sum(bytes) !== sha256) fail([`Could not get ${path}. Check the network and run this again. With --link you need no upload.`])
-      mkdirSync(dirname(to), { recursive: true })
-      writeFileSync(to, bytes)
-    }),
-  )
-  const publish = (env = {}) => {
-    const run = spawnSync("npx", ["-y", "artifact-cafe@latest", "publish", site, "--json", "--no-open", "--review", "off", "--title", titleOf(text)], {
-      encoding: "utf8",
-      env: { ...process.env, ...env },
-      shell: process.platform === "win32",
-    })
-    try {
-      return JSON.parse(run.stdout)
-    } catch {
-      return { error: { message: (run.stderr || String(run.error ?? "")).trim().slice(-300) } }
-    }
+  const send = async (path, headers, body) => {
+    const answer = await fetch(`${SITE}/api/v1/year-end${path}`, { body, headers, method: "POST" }).catch((error) => ({ error }))
+    const json = answer.json ? await answer.json().catch(() => ({})) : {}
+    return answer.ok ? json : { error: json.message ?? String(answer.error?.cause?.message ?? answer.error ?? answer.status) }
   }
-  let page = publish()
-  // A sandbox can refuse the npm cache in the home folder. Then the cache goes to a temporary folder.
-  let env
-  if (!page.url && !page.error?.code) {
-    env = { npm_config_cache: join(tmpdir(), "year-end-npm") }
-    page = publish(env)
+  let page
+  if (existsSync(note)) {
+    const old = JSON.parse(readFileSync(note, "utf8"))
+    const headers = { "content-type": "text/plain", "x-join-code": old.join }
+    const now = await fetch(`${SITE}/api/v1/year-end/join`, { headers }).then((a) => (a.ok ? a.json() : null)).catch(() => null)
+    // With other AIs in it, the page keeps this show as it is.
+    const answer = now?.names.length === 1 ? await send("/join", headers, text) : { error: "closed" }
+    if (!answer.error) page = { ...old, ...answer }
+    else console.log("NEW: the first page cannot change any more, so this is a new one.")
   }
-  // The first publish on a computer stops one time to show its manual.
-  if (page.error?.code === "read_skill_manual") page = publish(env)
-  if (page.error || !page.url) fail([`The page was not published: ${page.error?.message ?? "no answer"}`, "Run this again, or use --link, which uploads nothing."])
-  // Only the first answer has the claim link.
-  const note = join(site, ".artifactcafe", "claim.txt")
-  const token = page.claimUrl?.split("#claim=")[1]
-  if (token) writeFileSync(note, `https://artifact.cafe/claim/${token}\n`)
+  if (!page) {
+    page = await send("", { "content-type": "application/json" }, JSON.stringify({ intentId: randomUUID(), text }))
+    if (page.error) fail([`The page was not published: ${page.error}`, "Run this again. If it fails again, put the whole text in one code block in the chat, and tell the user to paste it at https://artifact.cafe/year-end"])
+  }
+  writeFileSync(note, JSON.stringify(page, null, 1))
   console.log(`LINK: ${page.url}`)
   console.log(`TYPE: ${kinds[0].code}`)
-  if (page.claimed) console.log("SAVED: it is in the artifact.cafe account of the user, and it stays.")
-  else {
-    console.log(`CLAIM: ${existsSync(note) ? readFileSync(note, "utf8").trim() : "the user got it with the first version"}`)
-    console.log(`GONE AFTER: ${new Date(page.expiresAt).toLocaleString()} unless the user claims it.`)
+  if (page.expiresAt) {
+    console.log(`CLAIM: ${page.claimUrl}`)
+    // The clock of a cloud computer is not the clock of the user.
+    const hours = Math.round((new Date(page.expiresAt) - Date.now()) / 3_600_000)
+    console.log(`GONE AFTER: ${hours} hours (${new Date(page.expiresAt).toISOString().slice(0, 16).replace("T", " ")} UTC), unless the user claims it.`)
   }
+  console.log(`NEXT AI: ${SITE}/year-end#/j/${page.join}`)
+  console.log("NOW: send the user LINK, CLAIM, and NEXT AI in one short message, and ask if another AI of theirs should come in too.")
   open(page.url)
 }
