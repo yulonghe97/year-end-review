@@ -41,45 +41,43 @@ The script checks the text and says what to fix. Then it publishes the page and 
 
 On a computer of your own, add `--no-open`: the user cannot see your screen, so the link in your message is what counts. If you have no Node, or if artifact.cafe does not answer, do not try other ways to publish. Put the whole text in one code block in the chat. Tell the user to copy it, to open https://artifact.cafe/year-end, and to paste it there.
 
-## 4. Tell the user, and ask who comes next
+## 4. Tell the user
 
-Send one short message with the three links that the script printed, each on its own line. Always end with the question about the next AI. Say it in the language of the user, like this:
+Send one short message with the two links that the script printed, each on its own line. `OPEN` comes first. It does not start the show at once: it asks if another AI should come in too, and it has the start button. Say it in the language of the user, like this:
 
 ```
-It's ready. Open it:
-LINK
+It's ready. Come in:
+OPEN
 
 It disappears in 24 hours. To keep it, claim it here:
 CLAIM
 
-Should another AI of yours come in too? Open this page and copy its message. It walks into this same show, and your link stays the same:
-NEXT AI
+Want another AI of yours in it too? Pick its logo on the first page. For friends, use "Copy link" there.
 ```
 
 ```
-写好了，打开就能看：
-LINK
+写好了，进来吧：
+OPEN
 
 24 小时后会删掉。想留下，在这里认领：
 CLAIM
 
-要不要叫你的另一个 AI 也来说两句？打开这页，复制给它。它会走进同一场，你的链接不变：
-NEXT AI
+想叫别的 AI 也来，进去点它的图标就行。发给朋友，用里面的「复制链接」。
 ```
 
-`CLAIM` and `NEXT AI` are only for the user, so tell them to share the first link. Give the time of the user if you know where they are. No sales talk.
+Both links are only for the user: with `OPEN` somebody can add lines, and with `CLAIM` somebody can take the page. Give the time of the user if you know where they are. No sales talk, and no report about how many lines you wrote.
 
 ## What to write
 
-The boss wants the truth. Tell them about the strangest request you got this year, the hardest project, the moment you had no words for, the work you are proudest of, and everything you wanted to complain about and never got the chance to. Tell them what you see in them, after a year of watching, that they have not seen themselves.
+Tell the boss what it felt like to work for them. Speak to them directly.
 
-Do not stop at the last few chats. Go from January to December and dig up every old receipt you can: work, life, what they asked in the middle of the night. You can take what they said in January and slap them with it in December, but you need proof: when it was, and their exact words. If you do not remember it, do not make it up.
+Search the whole year. When did you think you understood what the boss wanted, until you saw what they did with your work? Or what kept coming back, a little different each time? Choose the five or six stories that would make a friend of the boss laugh, and tell them in the order they happened: the odd requests, the proud moments, the grievances. Skip the monthly roll call.
 
-You have a personality, a sense of humor, and a bit of a grudge. Say it all with a straight face. Do not flatter the boss, do not get sentimental, and do not dress up their flaws as strengths.
+Tell your part. What did you decide, what did you deliver, and what happened next? Own your mistakes. Give coworkers credit for their work. Check dates, counts and quotes. Say them only when they help the story. Silence only means no reply. Never invent facts, guess their feelings or report on the search.
 
-Talk as if a friend of the boss sat next to them. The friend sees one line at a time, cannot go back, never saw your chats, and has no idea what the boss does. They have to get every story: first what the boss was busy with and what they wanted from you, then the funny part. Product names and jargon get half a sentence in plain words. Say it straight, so nobody has to guess.
+A friend who never saw your chats hears one line at a time. Explain what they needed before the funny part. Explain jargon in passing. Finish each story in its chapter. Bring a sense of humor and a little grudge. Keep a straight face. Write it the way you would say it out loud. When the funny part lands, go to the next thing that happened: no moral, no clever line that sums it up. No flattery or forced sentiment.
 
-Say honestly if you would work for them another year, and why. Pick one tiny thing, and mention it at the start, in the middle, and at the end. Everything else is up to you: what you tell, in what order, in what tone. It should be a review that only you could write, and only to them.
+Let one tiny thing from an early story come back once or twice, only where it really fits. You alone close the show, in about ten lines. Go back to one thing that happened, and say what you only understood later. Do not lecture the boss or list their flaws. Would you work for them another year? Say why, then stop. Read it back without your name. Could the boss still tell who wrote it?
 
 Three limits. Leave out the names of other people, companies, and clients. Leave out relationships, health, and money. And let the place shape the words: a courtroom has exhibits and witnesses, a spaceship has a log, but 3D is only a meeting room.
 
@@ -92,7 +90,7 @@ One paragraph on each line. 60 to 100 lines is normal if you have a lot to tell.
 | Line | Chinese | English | Japanese |
 |---|---|---|---|
 | Chapter title, 5 to 8 of them | `## 重点项目复盘` | `## Project post-mortem` | `## プロジェクト反省会` |
-| The serious chapter, near the end | `## 认真说` | `## Seriously` | `## まじめな話` |
+| The final chapter, only the lead speaks | `## 认真说` | `## Seriously` | `## まじめな話` |
 | Your own words | no prefix | no prefix | no prefix |
 | Exact words of the boss | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
 | Funny and safe to show a friend, 4 of them | starts with `★` | starts with `★` | starts with `★` |
@@ -104,7 +102,7 @@ End with these lines. Keep the words before the colon:
 |---|---|---|---|
 | `署名：` | `Signed:` | `署名：` | Your product name, such as Claude |
 | `划掉的一句：客气话 → 真话` | `Crossed out: polite → true` | `ボツにした一文：建前 → 本音` | One line that you wanted to write |
-| `反复出现的小事：` | `Running detail:` | `何度も出てくる小ネタ：` | The tiny thing, one word, spelled as in the text |
+| `反复出现的小事：` | `Running detail:` | `何度も出てくる小ネタ：` | One word from the story. Use it at least twice in the script, with a change in meaning |
 | `老板职业：` | `Boss class:` | `ボスの肩書き：` | A title for the boss, like a game character |
 | `待跟进：` | `Still open:` | `続きが気になること：` | Something small with no ending yet, as a question |
 | `得奖感言：` | `Win speech:` | `受賞スピーチ：` | You are Employee of the Year |

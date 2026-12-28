@@ -164,7 +164,9 @@ if (args.includes("--link")) {
     if (page.error) fail([`The page was not published: ${page.error}`, "Run this again. If it fails again, put the whole text in one code block in the chat, and tell the user to paste it at https://artifact.cafe/year-end"])
   }
   writeFileSync(note, JSON.stringify(page, null, 1))
-  console.log(`LINK: ${page.url}`)
+  // The first link asks about more AIs. The show itself is one press behind it.
+  const lobby = `${SITE}/year-end#/j/${page.join}`
+  console.log(`OPEN: ${lobby}`)
   console.log(`TYPE: ${kinds[0].code}`)
   if (page.expiresAt) {
     console.log(`CLAIM: ${page.claimUrl}`)
@@ -172,7 +174,7 @@ if (args.includes("--link")) {
     const hours = Math.round((new Date(page.expiresAt) - Date.now()) / 3_600_000)
     console.log(`GONE AFTER: ${hours} hours (${new Date(page.expiresAt).toISOString().slice(0, 16).replace("T", " ")} UTC), unless the user claims it.`)
   }
-  console.log(`NEXT AI: ${SITE}/year-end#/j/${page.join}`)
-  console.log("NOW: send the user LINK, CLAIM, and NEXT AI in one short message, and ask if another AI of theirs should come in too.")
-  open(page.url)
+  console.log(`THE SHOW ITSELF, for friends: ${page.url}`)
+  console.log("NOW: send the user OPEN and CLAIM in one short message. OPEN comes first.")
+  open(lobby)
 }

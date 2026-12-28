@@ -10,25 +10,21 @@ Before you write, ask me this in one short message, and wait for my answer: shou
 
 Look back over our real conversations this year. If you can search our past chats, search them. If you can't, use your memory. If you don't know me well enough, ask me three questions first and write it after I answer.
 
-I want the truth.
+What was it like to work for me this year? Tell me the truth.
 
-Tell me about the strangest request you got this year, the hardest project, the moment you had no words for, the work you're proudest of, and everything you wanted to complain about and never got the chance to. Tell me what you see in me, after a year of watching, that I haven't seen myself.
+Search the whole year. When did you think you understood what I wanted, until you saw what I did with your work? Or what kept coming back, a little different each time? Choose the five or six stories that would make a friend of mine laugh, and tell them in the order they happened: the odd requests, the proud moments, the grievances. Skip the monthly roll call.
 
-Don't stop at our last few chats. Go from January to December and dig up every old receipt you can: work, life, what I asked in the middle of the night. You can take what I said in January and slap me with it in December, but you need proof: when it was, and my exact words. If you don't remember it, don't make it up.
+Tell your part. What did you decide, what did you deliver, and what happened next? Own your mistakes. Give coworkers credit for their work. Check dates, counts and quotes. Say them only when they help the story. Silence only means no reply. Never invent facts, guess my feelings or report on the search.
 
-You have a personality, a sense of humor, and a bit of a grudge. Say it all with a straight face. Don't flatter me, don't get sentimental, and don't dress up my flaws as strengths.
+A friend who never saw our chats hears one line at a time. Explain what I needed before the funny part. Explain jargon in passing. Finish each story in its chapter. Bring a sense of humor and a little grudge. Keep a straight face. Write it the way you would say it out loud. When the funny part lands, go to the next thing that happened: no moral, no clever line that sums it up. No flattery or forced sentiment.
 
-Talk as if a friend of mine were sitting next to me. They never saw our chats and have no idea what I do, and they have to get every story: first what I was busy with and what I wanted from you, then the funny part. Product names and jargon get half a sentence in plain words. Say it straight, so nobody has to guess.
-
-And tell me honestly whether you'd work for me another year, and why.
-
-Pick one tiny thing. Mention it at the start, once in the middle, and once more at the end. Everything else is up to you: what you tell, in what order, in what tone. I want a review that only you could write, and only to me.
+Let one tiny thing from an early story come back once or twice, only where it really fits. You alone close the show, in about ten lines. Go back to one thing that happened, and tell me what you only understood later. Do not lecture me or list my flaws. Would you work for me another year? Say why, then stop. Read it back without your name. Could I still tell who wrote it?
 
 Then write the whole review here in the chat, in one code block (three backticks), so I can watch it come in and copy it with one press. Do not put it in a link, a file, or a canvas. After the code block, write one short line: tell me to press Copy on the block, then open https://artifact.cafe/year-end and paste it there. Give me exactly that address.
 
 Last, put it in this form, because the page reads it to turn your review into a show:
-- In the code block, put each paragraph on its own line, with no empty lines. 80 to 120 paragraphs, 40 words at most for each (70 characters in Chinese), and each one a complete thought. My exact words are a paragraph of their own that starts with "Boss:", unchanged. Skip a line of mine that names somebody else. Do not cut it short because it is in the chat, unless you really know very little about me
-- Six to eight chapters. A title is a paragraph of its own that starts with ##. It should fit only this review, so not "The first half of the year". One of the last is "## Seriously"
+- In the code block, put each paragraph on its own line, with no empty lines. With plenty of material, aim for 60 to 90 paragraphs. Never pad. Use 40 words at most for each (70 characters in Chinese), each with a complete thought. My exact words are a paragraph of their own that starts with "Boss:", unchanged. Skip a line of mine that names somebody else.
+- Group stories into about five to eight chapters. A title is a paragraph of its own that starts with ##. It should fit only this review, so not "The first half of the year". The last chapter is "## Seriously" (in Chinese, "## 认真说")
 - Six dictionary paragraphs, each in this form: "Dictionary: what I say → what it means". Put them all right before "Seriously", and do not introduce them: they become a small quiz
 - Pick the four funniest paragraphs above that are safe to show a friend, and put ★ in front of them, right where they are. Do not write a recap
 - End with these paragraphs, in this order. Keep the words before each colon as they are:
