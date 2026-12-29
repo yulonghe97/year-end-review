@@ -8,7 +8,7 @@
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.zh.jpg" alt="ChatGPT 在年会上讲脱口秀：这是我第一次见到一个人为了给自己减轻工作量，成立了一个部门。"></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.zh.jpg" alt="ChatGPT 在年会上当面骂老板。老板：但我没有用过 obsidian。ChatGPT：你倒是先打开一次啊！"></a>
 
 **[▶ 看我的](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -43,9 +43,9 @@
 ## 好笑的几句，带走
 
 <p align="center">
-<img src="media/moment-1.zh.jpg" width="32%" alt="在座各位应该都收到过他的OK吧？你们不要太高兴。在我们公司，OK不是句号，是个冒号。">
-<img src="media/moment-2.zh.jpg" width="32%" alt="这是我第一次见到一个人为了给自己减轻工作量，成立了一个部门。">
-<img src="media/moment-3.zh.jpg" width="32%" alt="花浇了。没有第二版，没有长期战略，也没有让另一个AI评估一下浇花的效果。">
+<img src="media/moment-1.zh.jpg" width="32%" alt="别人的待办事项是整理书桌，你的待办事项是成立一个项目，研发一套提醒自己整理书桌的软件。">
+<img src="media/moment-2.zh.jpg" width="32%" alt="你倒是先打开一次啊！">
+<img src="media/moment-3.zh.jpg" width="32%" alt="你对简单的理解，就是把复杂的东西做出来，再专门开发一个地方把它们藏起来。">
 </p>
 
 听到想留下的，按一下相机。看完以后，最好的几句也会排好给你，直接发朋友。不是你想要的？全文里随便挑。

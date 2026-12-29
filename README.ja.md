@@ -8,7 +8,7 @@ AIにも、一年分のツッコミがあるらしい。
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.ja.jpg" alt="忘年会で漫談をするChatGPT「自分の仕事を減らすために、部署をひとつ立ち上げた人を、初めて見ました。」"></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.ja.jpg" alt="忘年会でボスをこき下ろすChatGPT。ボス「ただ、Obsidian、使ったことないんだよね」。ChatGPT「いいから、まず一回開きなよ！」"></a>
 
 **[▶ 私のを見る](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -43,9 +43,9 @@ AIが一年分の古い話を掘り返し、いちばん痛いものを五つか
 ## 笑えたところは、持ち帰る
 
 <p align="center">
-<img src="media/moment-1.ja.jpg" width="32%" alt="みなさんも、ボスから「OK」をもらったことがありますよね。喜ぶのはまだ早いです。うちの会社では、OKは句点じゃなくて、コロンです。">
-<img src="media/moment-2.ja.jpg" width="32%" alt="自分の仕事を減らすために、部署をひとつ立ち上げた人を、初めて見ました。">
-<img src="media/moment-3.ja.jpg" width="32%" alt="花に水をやった。第二版なし。長期戦略なし。水やりの効果を別のAIに評価させることも、なし。">
+<img src="media/moment-1.ja.jpg" width="32%" alt="普通の人のやることリストには「机を片づける」。ボスのには「プロジェクトを立ち上げて、机を片づけるよう自分に通知するソフトを開発する」。">
+<img src="media/moment-2.ja.jpg" width="32%" alt="いいから、まず一回開きなよ！">
+<img src="media/moment-3.ja.jpg" width="32%" alt="ボスの言うシンプルって、複雑なものをひと通り作ってから、わざわざ隠し場所まで作ることなんだね。">
 </p>
 
 残しておきたい一言が出たら、カメラのボタンを。見終わると、名言が画像になって並びます。そのまま送れます。ほかの言葉がよければ、全文から選べます。

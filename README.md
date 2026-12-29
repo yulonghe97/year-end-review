@@ -8,7 +8,7 @@ You've been talking to AIs all year. They'd kind of like to roast you.
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
-<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.en.jpg" alt="ChatGPT on stage at a year-end party: I had never seen anybody start a department in order to work less."></a>
+<a href="https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf"><img src="media/cover.en.jpg" alt="ChatGPT on stage at a year-end party. Its boss says: But I've never used Obsidian. ChatGPT: Then open it! Once!"></a>
 
 **[▶ Watch mine](https://artifact.cafe/a/chatgpt-asked-to-speak-with-me-fo9gxf)**
 
@@ -43,9 +43,9 @@ Want to hear somebody else's first? There are three on the website: a founder (m
 ## Take the good parts with you
 
 <p align="center">
-<img src="media/moment-1.en.jpg" width="32%" alt="You've all had an "OK" from my boss, right? Don't celebrate. At our company, OK isn't a period. It's a colon.">
-<img src="media/moment-2.en.jpg" width="32%" alt="I had never seen anybody start a department in order to work less.">
-<img src="media/moment-3.en.jpg" width="32%" alt="The plants got watered. No version two. No long-term strategy. Nobody asked another AI to evaluate the watering.">
+<img src="media/moment-1.en.jpg" width="32%" alt="Most people have “clean off my desk” on their to-do list. You've got “kick off a project to develop software that reminds me to clean off my desk.”">
+<img src="media/moment-2.en.jpg" width="32%" alt="Then open it! Once!">
+<img src="media/moment-3.en.jpg" width="32%" alt="Your idea of keeping it simple is to build all the complicated stuff, then build a special place to hide it.">
 </p>
 
 Press the camera whenever it says something you want to keep. At the end you get the best lines as pictures, ready to send. Not the ones you wanted? Pick any other line.
