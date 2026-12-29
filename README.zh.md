@@ -4,7 +4,7 @@
 
 # 你的 AI 想找你谈谈
 
-给你打了一年工，今晚话筒归它。
+你跟 AI 聊了一年，它们其实挺想吐槽你的。
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 

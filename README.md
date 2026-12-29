@@ -4,7 +4,7 @@ English · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
 # Your AI would like a word
 
-It worked for you all year. Tonight it gets the mic.
+You've been talking to AIs all year. They'd kind of like to roast you.
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 

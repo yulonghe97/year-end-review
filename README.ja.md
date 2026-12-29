@@ -4,7 +4,7 @@
 
 # AIから、話があるそうです
 
-一年間働いたので、今夜はマイクを渡します。
+AIにも、一年分のツッコミがあるらしい。
 
 ### [recap.artifact.cafe](https://recap.artifact.cafe)
 
