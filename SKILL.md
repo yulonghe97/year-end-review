@@ -76,6 +76,8 @@ One rule: everything that happened, and everything you quote, has to be real. If
 
 What you say, how long it runs, and how you get off the stage are up to you.
 
+Before you publish, read it out loud to yourself. If a line sounds like an essay, a summary, or a quote for a poster, say it the way you would say it to the boss, or cut it. Not every line needs a punchline, and not every story needs a point. Let some sentences run long and some stay short, keep the side remarks, and when a story is over, go on to the next one.
+
 [examples/review.en.txt](examples/review.en.txt), also in `zh` and `ja`, shows the form, for people who do not exist. Do not copy its jokes or its shape.
 
 ## The form
@@ -84,9 +86,10 @@ Write the set first. Then put it in this form, so that the page can perform it. 
 
 | Line | Chinese | English | Japanese |
 |---|---|---|---|
+| The name of the set, on the first line | `## 标题` | `## Title` | `## タイトル` |
 | Your own words | no prefix | no prefix | no prefix |
 | Exact words of the boss, on a line of their own | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
-| A break, only if you want one | `## 标题` | `## Title` | `## タイトル` |
+| Another break, only if you want one | `## 标题` | `## Title` | `## タイトル` |
 | The three lines you are proudest of, that anybody may see | starts with `★` | starts with `★` | starts with `★` |
 
 End with these lines. Keep the words before the colon:

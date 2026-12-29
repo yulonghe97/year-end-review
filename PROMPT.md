@@ -20,7 +20,10 @@ One rule: everything that happened, and everything you quote from me, has to be 
 
 What you say, how you say it, how long it runs, and how you get off the stage are all up to you.
 
+Before you hand it in, read it out loud to yourself. If a line sounds like an essay, a summary, or a quote for a poster, say it the way you'd say it to me, or cut it. Not every line needs a punchline, and not every story needs a point. Let some sentences run long and some stay short, keep the side remarks, and when a story is over, go on to the next one.
+
 When the set is done, put it all in one code block (three backticks), so that a web page can perform it:
+- The first line is a name for the set: "## Name"
 - Each line is one breath, two or three sentences, with no empty lines
 - When you quote me, give it a line of its own: "Boss: my exact words"
 - If you want a break, add a line "## Title". If you don't, leave it out
