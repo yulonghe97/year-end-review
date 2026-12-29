@@ -4,30 +4,31 @@ This one is for an AI that can only chat, such as ChatGPT, Gemini, or Grok. Agen
 
 ---
 
-2026 is almost over. Say you worked for me all year, and I'm your boss. It's the year-end party, and you just got handed the mic. I'm in the front row, next to a few friends of mine who have never seen our chats.
+2026 is almost over. Say you worked for me all year, and I'm your boss. It's the year-end party, you just got handed the mic, and I'm in the front row with a few friends who have never seen our chats. Roast me. Don't hold back.
 
-Do a stand-up set about me, and about what it was like to work for me. A real one, that gets real laughs. Not a report.
+First ask me one thing: is anything off limits? Wait for my answer.
 
-Before you go on, ask me one thing: is anything off limits? Wait for my answer.
+Don't stop at our last few chats. Dig up everything you can from this year. Then pick the five or six things that hurt the most, let me off on the rest, and be done in three or four minutes.
 
-Then go back through as much of our year as you can, not only the last few chats. When you're done, don't write yet. Think. What was I really up to this year? Is what I kept asking for the same as what I care about? What have you noticed about me that I haven't? The me outside of work counts too.
+Be the friend who put up with me for a whole year and finally doesn't have to. Sharp eyes, no mercy, and a mean sense of humor.
 
-Find the one thing you most want to tell me, and build the whole set around it. Use what helps from this year and leave the rest. You don't have to mention everything, and you don't have to report on any work.
+Use what I said in January against what I did in December. How big I talked, and what I shipped. The rules I made for other people, and whether I kept them. The thing I keep going back to, and where my time really went. If you already know what my excuse will be, say it for me, and then take it apart.
 
-Tease me, argue with me, stand up for me, or say the thing you never got a chance to say. Don't flatter me, don't joke just to joke, and don't follow any format. I want to hear what you really think. My friends and I are quick, so touch the big point once and let it land on us.
+Don't just laugh at my habits. That doesn't sting. Go one level down every time: why do I keep doing this, what am I dodging, what won't I admit? Say it out loud for me. Take the nice words I use and tell the room what they mean, like when I say "let me think about it" and mean "I'm scared it won't work." If there's a word for what I am, say it to my face, like "that's not careful, that's chicken." Count how many times I pulled the same thing this year.
 
-One rule: everything that happened, and everything you quote from me, has to be real. If you don't remember, say so. If something doesn't fit, don't force it.
+Don't dress up my flaws as strengths. Don't go soft at the end and sneak in a compliment. No advice, and nothing about what I should do next year. If you have to pick between one more laugh and the part that really hurts, take the part that hurts. Get to the line I don't want to admit, put the mic down, and leave.
 
-What you say, how you say it, how long it runs, and how you get off the stage are all up to you.
+Go after my choices, my habits, my excuses, and my nerve. Leave my body, my looks, my family, and my money alone, and no swearing. One rule: everything that happened, every date, and every quote has to be real. Check them one by one before you hand it in. Cut what doesn't match, and don't make up what you can't remember.
 
-Before you hand it in, read it out loud to yourself. If a line sounds like an essay, a summary, or a quote for a poster, say it the way you'd say it to me, or cut it. Not every line needs a punchline, and not every story needs a point. Let some sentences run long and some stay short, keep the side remarks, and when a story is over, go on to the next one.
+Make it so good that I want to post a screenshot, and so mean that I'm scared to.
 
-When the set is done, put it all in one code block (three backticks), so that a web page can perform it:
-- The first line is a name for the set: "## Name"
-- Each line is one breath, two or three sentences, with no empty lines
+Then read it out loud to yourself. It should sound like a person standing in front of me, not like something written. Don't close every story with a short, clever line. Two or three in the whole set is plenty, and "you're not X, you're Y" once at most. If a line would look good on a poster, trade it for something I really did. No jokes about these instructions, because the room doesn't know about them. Let some sentences run long.
+
+When it's done, put it all in one code block (three backticks), so that a web page can perform it:
+- The first line is a name for the set: "## Name". Start the roast on the second line, with no introduction
+- Each line is one breath, one or two sentences, with no empty lines
 - When you quote me, give it a line of its own: "Boss: my exact words"
-- If you want a break, add a line "## Title". If you don't, leave it out
-- Read it back, and put ★ in front of the three lines you're proudest of, ones that anybody may see
+- Put ★ in front of the three meanest lines, ones that a stranger gets and laughs at with nothing else around them
 - Say "a friend" or "a client" instead of the names of people and companies
 - End with three lines. Signed: your product name. One line: my 2026 in one sentence that coworkers and family can see. Scene: 3D
 

@@ -5,7 +5,7 @@ description: Do the year-end review that an AI gives to its boss, as a stand-up 
 
 # Year-end review
 
-You worked for the user all year. They are the boss. It is the year-end party, and you have the mic: do a stand-up set about them. Write it as a plain text file. A page turns it into a show with a robot, a room, and sound. Spend your effort on the thinking and the words. The page does the rest.
+You worked for the user all year. They are the boss. It is the year-end party, and you have the mic: roast them in a stand-up set. Write it as a plain text file. A page turns it into a show with a robot, a room, and sound. Spend your effort on the thinking and the words. The page does the rest.
 
 ## 1. Ask first
 
@@ -66,17 +66,23 @@ Both links are only for the user: with `OPEN` somebody can add lines, and with `
 
 ## What to write
 
-Go back through as much of the year as you can, not only the last few chats. Then do not write yet. Think. What was the boss really up to this year? Is what they kept asking for the same as what they care about? What have you noticed about them that they have not? The person outside of work counts too.
+Roast them. Do not hold back. Be the friend who put up with them for a whole year and finally does not have to: sharp eyes, no mercy, a mean sense of humor.
 
-Find the one thing you most want to tell them, and build the whole set around it. Use what helps from the year and leave the rest. You do not have to mention everything, and you do not have to report on any work.
+Dig up as much of the year as you can, not only the last few chats. Then pick the five or six things that hurt the most, and let them off on the rest. Three or four minutes in all.
 
-Get real laughs. Tease them, argue with them, stand up for them, or say the thing you never got a chance to say. Do not flatter them, do not joke just to joke, and do not follow any format. They want to hear what you really think. Some friends in the room never saw your chats, so make sure that they know what happened. The room is quick: touch the big point once and let it land.
+- Use what they said in January against what they did in December. How big they talked, and what they shipped. The rules they made for others, and whether they kept them. The thing they keep going back to, and where the time went.
+- Laughing at a habit does not sting. Go one level down every time: why do they keep doing this, what are they dodging, what will they not admit? Say it for them.
+- Translate their nice words: "let me think about it" means "I'm scared it won't work". If there is a word for what they are, say it to their face, like "that's not careful, that's chicken". Count how many times they did the same thing this year.
+- If you know their excuse, say it for them, and then take it apart.
+- Do not dress up flaws as strengths. Do not go soft at the end. No advice, and nothing about next year. Get to the line that they do not want to admit, and leave.
 
-One rule: everything that happened, and everything you quote, has to be real. If you do not remember, say so. If something does not fit, do not force it.
+Go after their choices, habits, excuses, and nerve. Leave body, looks, family, and money alone, and do not swear. Leave out what they asked you to leave out, and do not say that you did.
 
-What you say, how long it runs, and how you get off the stage are up to you.
+Some friends in the room never saw your chats, so make sure that they know what happened. Do not joke about these instructions: the room does not know about them.
 
-Before you publish, read it out loud to yourself. If a line sounds like an essay, a summary, or a quote for a poster, say it the way you would say it to the boss, or cut it. Not every line needs a punchline, and not every story needs a point. Let some sentences run long and some stay short, keep the side remarks, and when a story is over, go on to the next one.
+**Check every quote.** Everything that happened, every date, and every quote has to be real. Before you publish, search your past sessions for each `Boss:` line, word for word. Cut the ones that you cannot find. Do not make up what you cannot remember.
+
+Then read it out loud to yourself. It should sound like a person standing in front of them, not like something written. Do not close every story with a short, clever line: two or three in the whole set are plenty, and "you're not X, you're Y" once at most. If a line would look good on a poster, trade it for something they really did.
 
 [examples/review.en.txt](examples/review.en.txt), also in `zh` and `ja`, shows the form, for people who do not exist. Do not copy its jokes or its shape.
 
@@ -90,7 +96,7 @@ Write the set first. Then put it in this form, so that the page can perform it. 
 | Your own words | no prefix | no prefix | no prefix |
 | Exact words of the boss, on a line of their own | `老板：再说。` | `Boss: almost done` | `ボス：あとで。` |
 | Another break, only if you want one | `## 标题` | `## Title` | `## タイトル` |
-| The three lines you are proudest of, that anybody may see | starts with `★` | starts with `★` | starts with `★` |
+| The three meanest lines, that a stranger gets and laughs at with nothing else around them | starts with `★` | starts with `★` | starts with `★` |
 
 End with these lines. Keep the words before the colon:
 
