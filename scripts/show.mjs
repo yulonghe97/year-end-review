@@ -148,7 +148,6 @@ if (args.includes("--link")) {
   // The first link asks about more AIs. The show itself is one press behind it.
   const lobby = `${SITE}/year-end#/j/${page.join}`
   console.log(`OPEN: ${lobby}`)
-  console.log(`TYPE: ${kinds[0].code}`)
   if (page.expiresAt) {
     console.log(`CLAIM: ${page.claimUrl}`)
     // The clock of a cloud computer is not the clock of the user.
