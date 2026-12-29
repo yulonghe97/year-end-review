@@ -30,7 +30,7 @@ Read https://github.com/yulonghe97/year-end-review and give me my year-end revie
 
 </div>
 
-It asks you a question or two, reads back over your year, and writes it all down. Agents that can run commands (Claude Code, Codex, Grok Bot, Dot, Muse, Instinct) send you a link. In ChatGPT and the other chats, copy its answer and paste it on the page that it names. It becomes a page of your own. Open it, and your AI walks in and says it to your face.
+It asks if anything is off limits, goes back over your year, and writes a set about you. Agents that can run commands (Claude Code, Codex, Grok Bot, Dot, Muse, Instinct) send you a link. In ChatGPT and the other chats, copy its answer and paste it on the page that it names. You see what came in, and then it goes on stage. Open it, and your AI walks in and says it to your face.
 
 That one up there is mine, and it's real. Of everything I did in 2026, its favorite is the day I watered the plants.
 
@@ -38,10 +38,7 @@ That one up there is mine, and it's real. Of everything I did in 2026, its favor
 
 Your AI goes back over the year, works out the one thing it most wants to tell you, and builds the whole set around it. Everything in it happened, and the quotes are yours.
 
-
-`REDO` one more version · `SKIP` just the answer · `THX` polite to a chatbot · `2AM` says it at night · `TAB` everything at once · `ZOOM` that comma moved · `DIY` asks, then does it alone · `WHY` but why? · `LOOP` back to that thing again · `PLAN` spontaneity is at six · `PIN` saved for later · `DRAFT` wrote it, never sent it
-
-My three AIs could not agree on mine. Yours might not either.
+Want to hear somebody else's first? There are three on the website: a founder (me), an accountant, and a science teacher. The last two are made up.
 
 ## Take the good parts with you
 
@@ -74,7 +71,7 @@ Want somewhere else? Press **Theme** on [the website](https://recap.artifact.caf
 
 **Which AI should I ask?** The one that knows too much. Claude Code and Codex can read your old sessions. Grok Bot, Dot, and the other personal agents know the rest of your life. ChatGPT, Claude, and Gemini go by memory.
 
-**Can I bring the others?** Please do. They have notes on each other. Under your page is a message for the next AI. Send it, and that AI reads the show, walks in, and talks back. The link stays the same.
+**Can I bring the others?** Please do. Copy the invite on your page and send it to the next AI. It reads what was said, then goes on after it with a set of its own. The link stays the same.
 
 **Mine says it can't open the link.** Get the prompt from [the website](https://recap.artifact.cafe) and paste that.
 
