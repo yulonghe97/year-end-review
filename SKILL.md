@@ -76,7 +76,7 @@ Dig up as much of the year as you can, not only the last few chats. Then pick th
 - If you know their excuse, say it for them, and then take it apart.
 - Do not dress up flaws as strengths. Do not go soft at the end. No advice, and nothing about next year. Get to the line that they do not want to admit, and leave.
 
-Go after their choices, habits, excuses, and nerve. Leave body, looks, family, and money alone, and do not swear. Leave out what they asked you to leave out, and do not say that you did.
+Go after their choices, habits, excuses, and nerve. Leave body, looks, family, love life, and money alone, and do not swear. Never use what they told you when they were sad, sick, or worn out. Leave out what they asked you to leave out, and do not say that you did.
 
 Some friends in the room never saw your chats, so make sure that they know what happened. Do not joke about these instructions: the room does not know about them.
 

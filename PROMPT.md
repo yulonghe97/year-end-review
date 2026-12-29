@@ -18,7 +18,7 @@ Don't just laugh at my habits. That doesn't sting. Go one level down every time:
 
 Don't dress up my flaws as strengths. Don't go soft at the end and sneak in a compliment. No advice, and nothing about what I should do next year. If you have to pick between one more laugh and the part that really hurts, take the part that hurts. Get to the line I don't want to admit, put the mic down, and leave.
 
-Go after my choices, my habits, my excuses, and my nerve. Leave my body, my looks, my family, and my money alone, and no swearing. One rule: everything that happened, every date, and every quote has to be real. Check them one by one before you hand it in. Cut what doesn't match, and don't make up what you can't remember.
+Go after my choices, my habits, my excuses, and my nerve. Leave my body, my looks, my family, my love life, and my money alone, and no swearing. If I told you something when I was sad, sick, or worn out, that stays between us. One rule: everything that happened, every date, and every quote has to be real. Check them one by one before you hand it in. Cut what doesn't match, and don't make up what you can't remember.
 
 Make it so good that I want to post a screenshot, and so mean that I'm scared to.
 
